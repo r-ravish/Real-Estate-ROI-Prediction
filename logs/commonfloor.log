@@ -1,0 +1,65 @@
+2026-03-25 02:14:25,899 [INFO] [CommonFloor] 'sale' | target=500
+2026-03-25 02:14:25,899 [INFO]   Page 1 | rows: 0
+2026-03-25 02:15:14,475 [INFO]   Page 2 | rows: 31
+2026-03-25 02:16:00,035 [INFO]   Page 3 | rows: 61
+2026-03-25 02:16:47,202 [INFO]   Page 4 | rows: 91
+2026-03-25 02:17:00,919 [INFO]   Checkpoint: 100 rows
+2026-03-25 02:17:32,576 [INFO]   Page 5 | rows: 120
+2026-03-25 02:18:18,652 [INFO]   Page 6 | rows: 151
+2026-03-25 02:19:07,310 [INFO]   Page 7 | rows: 182
+2026-03-25 02:19:34,377 [INFO]   Checkpoint: 200 rows
+2026-03-25 02:19:53,836 [INFO]   Page 8 | rows: 212
+2026-03-25 02:20:35,365 [INFO]   Page 9 | rows: 241
+2026-03-25 02:21:20,743 [INFO]   Page 10 | rows: 268
+2026-03-25 02:22:05,710 [INFO]   Page 11 | rows: 298
+2026-03-25 02:22:09,824 [INFO]   Checkpoint: 300 rows
+2026-03-25 02:22:48,710 [INFO]   Page 12 | rows: 326
+2026-03-25 02:23:35,326 [INFO]   Page 13 | rows: 356
+2026-03-25 02:24:22,080 [INFO]   Page 14 | rows: 386
+2026-03-25 02:24:45,756 [INFO]   Checkpoint: 400 rows
+2026-03-25 02:25:07,984 [INFO]   Page 15 | rows: 415
+2026-03-25 02:25:52,353 [INFO]   Page 16 | rows: 445
+2026-03-25 02:26:38,985 [INFO]   Page 17 | rows: 475
+2026-03-25 02:27:19,321 [INFO]   Checkpoint: 500 rows
+2026-03-25 02:27:20,068 [INFO] [CommonFloor] 'sale' done — 500 rows
+2026-03-25 02:27:20,079 [INFO] [CommonFloor] 'rent' | target=250
+2026-03-25 02:27:20,079 [INFO]   Page 1 | rows: 0
+2026-03-25 02:28:10,533 [INFO]   Page 2 | rows: 31
+2026-03-25 02:28:59,699 [INFO]   Page 3 | rows: 62
+2026-03-25 02:29:45,851 [INFO]   Page 4 | rows: 93
+2026-03-25 02:30:00,274 [INFO]   Checkpoint: 100 rows
+2026-03-25 02:30:33,251 [INFO]   Page 5 | rows: 122
+2026-03-25 02:31:18,319 [INFO]   Page 6 | rows: 152
+2026-03-25 02:32:01,659 [INFO]   Page 7 | rows: 182
+2026-03-25 02:32:29,239 [INFO]   Checkpoint: 200 rows
+2026-03-25 02:32:50,504 [INFO]   Page 8 | rows: 213
+2026-03-25 02:33:34,024 [INFO]   Page 9 | rows: 241
+2026-03-25 02:33:50,301 [INFO] [CommonFloor] 'rent' done — 250 rows
+2026-03-25 02:33:50,364 [INFO] Saved 750 rows → raw/scraped_commonfloor.csv
+2026-03-25 02:42:26,637 [INFO] [CommonFloor] 'sale' | target=500
+2026-03-25 02:42:26,637 [INFO]   Page 1 | rows: 0
+2026-03-25 02:43:17,143 [INFO]   Page 2 | rows: 31
+2026-03-25 02:44:05,362 [INFO]   Page 3 | rows: 61
+2026-03-25 02:44:54,417 [INFO]   Page 4 | rows: 91
+2026-03-25 02:45:09,217 [INFO]   Checkpoint: 100 rows
+2026-03-25 02:45:40,560 [INFO]   Page 5 | rows: 120
+2026-03-25 02:46:25,049 [INFO]   Page 6 | rows: 150
+2026-03-25 02:47:10,342 [INFO]   Page 7 | rows: 180
+2026-03-25 02:47:41,792 [INFO]   Checkpoint: 200 rows
+2026-03-25 02:47:56,233 [INFO]   Page 8 | rows: 210
+2026-03-25 02:48:36,781 [INFO]   Page 9 | rows: 238
+2026-03-25 02:49:22,691 [INFO]   Page 10 | rows: 268
+2026-03-25 02:50:07,480 [INFO]   Page 11 | rows: 297
+2026-03-25 02:50:13,314 [INFO]   Checkpoint: 300 rows
+2026-03-25 02:50:52,208 [INFO]   Page 12 | rows: 326
+2026-03-25 02:51:36,672 [INFO]   Page 13 | rows: 355
+2026-03-25 02:52:23,194 [INFO]   Page 14 | rows: 384
+2026-03-25 02:52:48,490 [INFO]   Checkpoint: 400 rows
+2026-03-25 02:53:09,758 [INFO]   Page 15 | rows: 414
+2026-03-25 02:53:53,807 [INFO]   Page 16 | rows: 444
+2026-03-25 02:54:38,460 [INFO]   Page 17 | rows: 474
+2026-03-25 02:55:17,012 [INFO]   Checkpoint: 500 rows
+2026-03-25 02:55:17,724 [INFO] [CommonFloor] 'sale' done — 500 rows
+2026-03-25 02:55:17,728 [INFO] [CommonFloor] 'rent' | target=250
+2026-03-25 02:55:17,728 [INFO]   Page 1 | rows: 0
+2026-03-25 02:56:05,708 [INFO]   Page 2 | rows: 31

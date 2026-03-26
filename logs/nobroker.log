@@ -1,0 +1,360 @@
+2026-03-25 02:38:27,127 [INFO] [NoBroker] API path 'sale' | target=2200
+2026-03-25 02:38:27,127 [INFO]   API page 1 | rows: 0
+2026-03-25 02:38:27,348 [INFO]   API returned 0 items on page 1. Done.
+2026-03-25 02:38:27,348 [INFO]   API collected 0 rows
+2026-03-25 02:38:27,348 [INFO] API gave only 0 rows — switching to HTML fallback
+2026-03-25 02:38:27,348 [INFO] [NoBroker] HTML fallback 'sale' | target=2200
+2026-03-25 02:38:27,348 [INFO]   HTML page 1 | rows: 0
+2026-03-25 02:38:27,480 [INFO]   No listings on page 1. Stopping.
+2026-03-25 02:38:27,480 [INFO]   HTML collected 0 rows
+2026-03-25 02:38:27,480 [INFO] [NoBroker] 'sale' total — 0 rows
+2026-03-25 02:38:27,481 [INFO] [NoBroker] API path 'rent' | target=1800
+2026-03-25 02:38:27,481 [INFO]   API page 1 | rows: 0
+2026-03-25 02:38:27,587 [INFO]   API returned 0 items on page 1. Done.
+2026-03-25 02:38:27,587 [INFO]   API collected 0 rows
+2026-03-25 02:38:27,587 [INFO] API gave only 0 rows — switching to HTML fallback
+2026-03-25 02:38:27,587 [INFO] [NoBroker] HTML fallback 'rent' | target=1800
+2026-03-25 02:38:27,587 [INFO]   HTML page 1 | rows: 0
+2026-03-25 02:38:27,897 [WARNING]   HTML page error: 404 Client Error: Not Found for url: https://www.nobroker.in:443/404
+2026-03-25 02:38:27,898 [INFO]   HTML collected 0 rows
+2026-03-25 02:38:27,898 [INFO] [NoBroker] 'rent' total — 0 rows
+2026-03-25 02:38:27,917 [INFO] Saved 0 rows → raw/scraped_nobroker.csv
+2026-03-25 02:47:57,422 [INFO] [NoBroker] API disabled for 'sale' — using HTML directly
+2026-03-25 02:47:57,422 [INFO] API gave only 0 rows — switching to HTML fallback
+2026-03-25 02:47:57,422 [INFO] [NoBroker] HTML fallback 'sale' | target=2000
+2026-03-25 02:47:57,422 [INFO]   HTML page 1 | rows: 0
+2026-03-25 02:47:57,692 [INFO]   No listings on page 1. Stopping.
+2026-03-25 02:47:57,692 [INFO]   HTML collected 0 rows
+2026-03-25 02:47:57,692 [INFO] [NoBroker] 'sale' total — 0 rows
+2026-03-25 02:47:57,693 [INFO] [NoBroker] API disabled for 'rent' — using HTML directly
+2026-03-25 02:47:57,693 [INFO] API gave only 0 rows — switching to HTML fallback
+2026-03-25 02:47:57,693 [INFO] [NoBroker] HTML fallback 'rent' | target=1100
+2026-03-25 02:47:57,693 [INFO]   HTML page 1 | rows: 0
+2026-03-25 02:48:23,368 [INFO]   HTML page 2 | rows: 25
+2026-03-25 02:48:24,880 [INFO]   HTML page 3 | rows: 25
+2026-03-25 02:48:25,817 [INFO]   HTML page 4 | rows: 25
+2026-03-25 02:48:26,919 [INFO]   HTML page 5 | rows: 25
+2026-03-25 02:48:27,992 [INFO]   HTML page 6 | rows: 25
+2026-03-25 02:48:29,255 [INFO]   HTML page 7 | rows: 25
+2026-03-25 02:48:30,610 [INFO]   HTML page 8 | rows: 25
+2026-03-25 02:48:31,900 [INFO]   HTML page 9 | rows: 25
+2026-03-25 02:48:32,964 [INFO]   HTML page 10 | rows: 25
+2026-03-25 02:48:34,420 [INFO]   HTML page 11 | rows: 25
+2026-03-25 02:48:35,569 [INFO]   HTML page 12 | rows: 25
+2026-03-25 02:48:37,150 [INFO]   HTML page 13 | rows: 25
+2026-03-25 02:48:38,375 [INFO]   HTML page 14 | rows: 25
+2026-03-25 02:48:39,531 [INFO]   HTML page 15 | rows: 25
+2026-03-25 02:48:40,554 [INFO]   HTML page 16 | rows: 25
+2026-03-25 02:48:41,781 [INFO]   HTML page 17 | rows: 25
+2026-03-25 02:48:43,102 [INFO]   HTML page 18 | rows: 25
+2026-03-25 02:48:44,393 [INFO]   HTML page 19 | rows: 25
+2026-03-25 02:48:45,739 [INFO]   HTML page 20 | rows: 25
+2026-03-25 02:48:47,273 [INFO]   HTML page 21 | rows: 25
+2026-03-25 02:48:48,705 [INFO]   HTML page 22 | rows: 25
+2026-03-25 02:48:49,559 [INFO]   HTML page 23 | rows: 25
+2026-03-25 02:48:50,492 [INFO]   HTML page 24 | rows: 25
+2026-03-25 02:48:51,967 [INFO]   HTML page 25 | rows: 25
+2026-03-25 02:48:53,483 [INFO]   HTML page 26 | rows: 25
+2026-03-25 02:48:54,439 [INFO]   HTML page 27 | rows: 25
+2026-03-25 02:48:55,806 [INFO]   HTML page 28 | rows: 25
+2026-03-25 02:48:56,944 [INFO]   HTML page 29 | rows: 25
+2026-03-25 02:48:58,611 [INFO]   HTML page 30 | rows: 25
+2026-03-25 02:48:59,731 [INFO]   HTML page 31 | rows: 25
+2026-03-25 02:49:00,853 [INFO]   HTML page 32 | rows: 25
+2026-03-25 02:49:02,544 [INFO]   HTML page 33 | rows: 25
+2026-03-25 02:49:04,043 [INFO]   HTML page 34 | rows: 25
+2026-03-25 02:49:05,115 [INFO]   HTML page 35 | rows: 25
+2026-03-25 02:49:06,355 [INFO]   HTML page 36 | rows: 25
+2026-03-25 02:49:07,382 [INFO]   HTML page 37 | rows: 25
+2026-03-25 02:49:08,549 [INFO]   HTML page 38 | rows: 25
+2026-03-25 02:49:09,713 [INFO]   HTML page 39 | rows: 25
+2026-03-25 02:49:10,894 [INFO]   HTML page 40 | rows: 25
+2026-03-25 02:49:12,512 [INFO]   HTML page 41 | rows: 25
+2026-03-25 02:49:13,513 [INFO]   HTML page 42 | rows: 25
+2026-03-25 02:49:15,163 [INFO]   HTML page 43 | rows: 25
+2026-03-25 02:49:16,261 [INFO]   HTML page 44 | rows: 25
+2026-03-25 02:49:17,842 [INFO]   HTML page 45 | rows: 25
+2026-03-25 02:49:19,151 [INFO]   HTML page 46 | rows: 25
+2026-03-25 02:49:20,626 [INFO]   HTML page 47 | rows: 25
+2026-03-25 02:49:21,742 [INFO]   HTML page 48 | rows: 25
+2026-03-25 02:49:23,244 [INFO]   HTML page 49 | rows: 25
+2026-03-25 02:49:24,509 [INFO]   HTML page 50 | rows: 25
+2026-03-25 02:49:26,054 [INFO]   HTML page 51 | rows: 25
+2026-03-25 02:49:27,388 [INFO]   HTML page 52 | rows: 25
+2026-03-25 02:49:28,541 [INFO]   HTML page 53 | rows: 25
+2026-03-25 02:49:29,405 [INFO]   HTML page 54 | rows: 25
+2026-03-25 02:49:31,081 [INFO]   HTML page 55 | rows: 25
+2026-03-25 02:49:32,209 [INFO]   HTML page 56 | rows: 25
+2026-03-25 02:49:33,495 [INFO]   HTML page 57 | rows: 25
+2026-03-25 02:49:34,831 [INFO]   HTML page 58 | rows: 25
+2026-03-25 02:49:35,794 [INFO]   HTML page 59 | rows: 25
+2026-03-25 02:49:36,944 [INFO]   HTML page 60 | rows: 25
+2026-03-25 02:49:38,474 [INFO]   HTML page 61 | rows: 25
+2026-03-25 02:49:39,722 [INFO]   HTML page 62 | rows: 25
+2026-03-25 02:49:41,425 [INFO]   HTML page 63 | rows: 25
+2026-03-25 02:49:43,007 [INFO]   HTML page 64 | rows: 25
+2026-03-25 02:49:44,406 [INFO]   HTML page 65 | rows: 25
+2026-03-25 02:49:45,383 [INFO]   HTML page 66 | rows: 25
+2026-03-25 02:49:46,723 [INFO]   HTML page 67 | rows: 25
+2026-03-25 02:49:47,769 [INFO]   HTML page 68 | rows: 25
+2026-03-25 02:49:49,126 [INFO]   HTML page 69 | rows: 25
+2026-03-25 02:49:50,601 [INFO]   HTML page 70 | rows: 25
+2026-03-25 02:49:52,365 [INFO]   HTML page 71 | rows: 25
+2026-03-25 02:49:53,417 [INFO]   HTML page 72 | rows: 25
+2026-03-25 02:49:54,905 [INFO]   HTML page 73 | rows: 25
+2026-03-25 02:49:56,052 [INFO]   HTML page 74 | rows: 25
+2026-03-25 02:49:57,191 [INFO]   HTML page 75 | rows: 25
+2026-03-25 02:49:58,801 [INFO]   HTML page 76 | rows: 25
+2026-03-25 02:49:59,880 [INFO]   HTML page 77 | rows: 25
+2026-03-25 02:50:00,993 [INFO]   HTML page 78 | rows: 25
+2026-03-25 02:50:02,440 [INFO]   HTML page 79 | rows: 25
+2026-03-25 02:50:03,736 [INFO]   HTML page 80 | rows: 25
+2026-03-25 02:50:05,536 [INFO]   HTML page 81 | rows: 25
+2026-03-25 02:50:06,849 [INFO]   HTML page 82 | rows: 25
+2026-03-25 02:50:08,660 [INFO]   HTML page 83 | rows: 25
+2026-03-25 02:50:09,698 [INFO]   HTML page 84 | rows: 25
+2026-03-25 02:50:11,510 [INFO]   HTML page 85 | rows: 25
+2026-03-25 02:50:12,751 [INFO]   HTML page 86 | rows: 25
+2026-03-25 02:50:14,073 [INFO]   HTML page 87 | rows: 25
+2026-03-25 02:50:15,431 [INFO]   HTML page 88 | rows: 25
+2026-03-25 02:50:16,725 [INFO]   HTML page 89 | rows: 25
+2026-03-25 02:50:18,037 [INFO]   HTML page 90 | rows: 25
+2026-03-25 02:50:19,357 [INFO]   HTML page 91 | rows: 25
+2026-03-25 02:50:20,845 [INFO]   HTML page 92 | rows: 25
+2026-03-25 02:50:22,161 [INFO]   HTML page 93 | rows: 25
+2026-03-25 02:50:23,959 [INFO]   HTML page 94 | rows: 25
+2026-03-25 02:50:25,505 [INFO]   HTML page 95 | rows: 25
+2026-03-25 02:50:27,109 [INFO]   HTML page 96 | rows: 25
+2026-03-25 02:50:28,437 [INFO]   HTML page 97 | rows: 25
+2026-03-25 02:50:30,215 [INFO]   HTML page 98 | rows: 25
+2026-03-25 02:50:31,604 [INFO]   HTML page 99 | rows: 25
+2026-03-25 02:50:33,386 [INFO]   HTML page 100 | rows: 25
+2026-03-25 02:50:34,622 [INFO]   HTML page 101 | rows: 25
+2026-03-25 02:50:36,095 [INFO]   HTML page 102 | rows: 25
+2026-03-25 02:50:37,275 [INFO]   HTML page 103 | rows: 25
+2026-03-25 02:50:38,615 [INFO]   HTML page 104 | rows: 25
+2026-03-25 02:50:39,527 [INFO]   HTML page 105 | rows: 25
+2026-03-25 02:50:40,550 [INFO]   HTML page 106 | rows: 25
+2026-03-25 02:50:41,862 [INFO]   HTML page 107 | rows: 25
+2026-03-25 02:50:43,107 [INFO]   HTML page 108 | rows: 25
+2026-03-25 02:50:44,552 [INFO]   HTML page 109 | rows: 25
+2026-03-25 02:50:45,995 [INFO]   HTML page 110 | rows: 25
+2026-03-25 02:50:47,579 [INFO]   HTML page 111 | rows: 25
+2026-03-25 02:50:48,699 [INFO]   HTML page 112 | rows: 25
+2026-03-25 02:50:49,600 [INFO]   HTML page 113 | rows: 25
+2026-03-25 02:50:51,049 [INFO]   HTML page 114 | rows: 25
+2026-03-25 02:50:52,208 [INFO]   HTML page 115 | rows: 25
+2026-03-25 02:50:53,686 [INFO]   HTML page 116 | rows: 25
+2026-03-25 02:50:55,211 [INFO]   HTML page 117 | rows: 25
+2026-03-25 02:50:56,485 [INFO]   HTML page 118 | rows: 25
+2026-03-25 02:50:57,375 [INFO]   HTML page 119 | rows: 25
+2026-03-25 02:50:58,809 [INFO]   HTML page 120 | rows: 25
+2026-03-25 02:51:00,335 [INFO]   HTML page 121 | rows: 25
+2026-03-25 02:51:02,007 [INFO]   HTML page 122 | rows: 25
+2026-03-25 02:51:03,457 [INFO]   HTML page 123 | rows: 25
+2026-03-25 02:51:04,682 [INFO]   HTML page 124 | rows: 25
+2026-03-25 02:51:05,925 [INFO]   HTML page 125 | rows: 25
+2026-03-25 02:51:07,424 [INFO]   HTML page 126 | rows: 25
+2026-03-25 02:51:08,812 [INFO]   HTML page 127 | rows: 25
+2026-03-25 02:51:10,167 [INFO]   HTML page 128 | rows: 25
+2026-03-25 02:51:11,825 [INFO]   HTML page 129 | rows: 25
+2026-03-25 02:51:12,677 [INFO]   HTML page 130 | rows: 25
+2026-03-25 02:51:14,381 [INFO]   HTML page 131 | rows: 25
+2026-03-25 02:51:15,907 [INFO]   HTML page 132 | rows: 25
+2026-03-25 02:51:16,781 [INFO]   HTML page 133 | rows: 25
+2026-03-25 02:51:17,932 [INFO]   HTML page 134 | rows: 25
+2026-03-25 02:51:19,525 [INFO]   HTML page 135 | rows: 25
+2026-03-25 02:51:20,901 [INFO]   HTML page 136 | rows: 25
+2026-03-25 02:51:21,983 [INFO]   HTML page 137 | rows: 25
+2026-03-25 02:51:23,659 [INFO]   HTML page 138 | rows: 25
+2026-03-25 02:51:25,412 [INFO]   HTML page 139 | rows: 25
+2026-03-25 02:51:27,196 [INFO]   HTML page 140 | rows: 25
+2026-03-25 02:51:28,579 [INFO]   HTML page 141 | rows: 25
+2026-03-25 02:51:29,794 [INFO]   HTML page 142 | rows: 25
+2026-03-25 02:51:31,304 [INFO]   HTML page 143 | rows: 25
+2026-03-25 02:51:32,869 [INFO]   HTML page 144 | rows: 25
+2026-03-25 02:51:34,414 [INFO]   HTML page 145 | rows: 25
+2026-03-25 02:51:35,453 [INFO]   HTML page 146 | rows: 25
+2026-03-25 02:59:34,892 [INFO] [NoBroker] API disabled for 'sale' — using HTML directly
+2026-03-25 02:59:34,892 [INFO] API gave only 0 rows — switching to HTML fallback
+2026-03-25 02:59:34,892 [INFO] [NoBroker] HTML fallback 'sale' | target=2000
+2026-03-25 02:59:34,892 [INFO]   HTML page 1 | rows: 0
+2026-03-25 02:59:35,189 [INFO]   No listings on page 1. Stopping.
+2026-03-25 02:59:35,189 [INFO]   HTML collected 0 rows
+2026-03-25 02:59:35,189 [INFO] [NoBroker] 'sale' total — 0 rows
+2026-03-25 02:59:35,190 [INFO] [NoBroker] API disabled for 'rent' — using HTML directly
+2026-03-25 02:59:35,191 [INFO] API gave only 0 rows — switching to HTML fallback
+2026-03-25 02:59:35,191 [INFO] [NoBroker] HTML fallback 'rent' | target=1100
+2026-03-25 02:59:35,191 [INFO]   HTML page 1 | rows: 0
+2026-03-25 02:59:57,560 [INFO]   HTML page 2 | rows: 25
+2026-03-25 02:59:58,916 [INFO]   HTML page 3 | rows: 25
+2026-03-25 03:00:00,295 [INFO]   HTML page 4 | rows: 25
+2026-03-25 03:00:01,613 [INFO]   HTML page 5 | rows: 25
+2026-03-25 03:00:03,091 [INFO]   HTML page 6 | rows: 25
+2026-03-25 03:00:04,330 [INFO]   HTML page 7 | rows: 25
+2026-03-25 03:00:05,900 [INFO]   HTML page 8 | rows: 25
+2026-03-25 03:00:07,083 [INFO]   HTML page 9 | rows: 25
+2026-03-25 03:00:08,421 [INFO]   HTML page 10 | rows: 25
+2026-03-25 03:00:10,123 [INFO]   HTML page 11 | rows: 25
+2026-03-25 03:00:11,163 [INFO]   HTML page 12 | rows: 25
+2026-03-25 03:00:12,143 [INFO]   HTML page 13 | rows: 25
+2026-03-25 03:00:13,280 [INFO]   HTML page 14 | rows: 25
+2026-03-25 03:00:14,580 [INFO]   HTML page 15 | rows: 25
+2026-03-25 03:00:16,313 [INFO]   HTML page 16 | rows: 25
+2026-03-25 03:00:17,650 [INFO]   HTML page 17 | rows: 25
+2026-03-25 03:00:19,274 [INFO]   HTML page 18 | rows: 25
+2026-03-25 03:00:20,477 [INFO]   HTML page 19 | rows: 25
+2026-03-25 03:00:21,532 [INFO]   HTML page 20 | rows: 25
+2026-03-25 03:00:23,114 [INFO]   HTML page 21 | rows: 25
+2026-03-25 03:00:24,656 [INFO]   HTML page 22 | rows: 25
+2026-03-25 03:00:26,016 [INFO]   HTML page 23 | rows: 25
+2026-03-25 03:00:27,519 [INFO]   HTML page 24 | rows: 25
+2026-03-25 03:00:28,688 [INFO]   HTML page 25 | rows: 25
+2026-03-25 03:00:30,630 [INFO]   HTML page 26 | rows: 25
+2026-03-25 03:00:31,906 [INFO]   HTML page 27 | rows: 25
+2026-03-25 03:00:33,387 [INFO]   HTML page 28 | rows: 25
+2026-03-25 03:00:35,030 [INFO]   HTML page 29 | rows: 25
+2026-03-26 01:27:54,272 [INFO] [NoBroker] API disabled for 'sale' — using HTML directly
+2026-03-26 01:27:54,273 [INFO] API gave only 0 rows — switching to HTML fallback
+2026-03-26 01:27:54,273 [INFO] [NoBroker] HTML fallback 'sale' | target=2
+2026-03-26 01:27:54,273 [INFO]   HTML page 1 | rows: 0
+2026-03-26 01:27:55,562 [INFO]   No listings on page 1. Stopping.
+2026-03-26 01:27:55,562 [INFO]   HTML collected 0 rows
+2026-03-26 01:27:55,562 [INFO] [NoBroker] 'sale' total — 0 rows
+2026-03-26 01:27:55,563 [INFO] [NoBroker] API disabled for 'rent' — using HTML directly
+2026-03-26 01:27:55,564 [INFO] API gave only 0 rows — switching to HTML fallback
+2026-03-26 01:27:55,564 [INFO] [NoBroker] HTML fallback 'rent' | target=2
+2026-03-26 01:27:55,564 [INFO]   HTML page 1 | rows: 0
+2026-03-26 01:28:00,864 [INFO]   HTML collected 2 rows
+2026-03-26 01:28:00,912 [INFO] [NoBroker] 'rent' total — 2 rows
+2026-03-26 01:28:00,937 [INFO] Saved 2 rows → raw/scraped_nobroker.csv
+2026-03-26 01:37:51,068 [INFO] [NoBroker] API disabled for 'sale' — using HTML directly
+2026-03-26 01:37:51,068 [INFO] API gave only 0 rows — switching to HTML fallback
+2026-03-26 01:37:51,068 [INFO] [NoBroker] HTML fallback 'sale' | target=2000
+2026-03-26 01:37:51,068 [INFO]   HTML page 1 | rows: 0
+2026-03-26 01:38:33,470 [WARNING] HTML fetch failed https://www.nobroker.in/property/buy/1-bhk-apartment-for-sale-in-yemalur-bellandur-bangalore/8a9f03838a2f9ec1018a3027c10d3ef1/detail: HTTPSConnectionPool(host='www.nobroker.in', port=443): Read timed out. (read timeout=15)
+2026-03-26 01:38:33,689 [WARNING] HTML fetch failed https://www.nobroker.in/property/buy/1-bhk-apartment-for-sale-in-yemalur-bellandur-bangalore/8a9f03838a2f9ec1018a3027c10d3ef1/detail#explore-nearby: HTTPSConnectionPool(host='www.nobroker.in', port=443): Max retries exceeded with url: /property/buy/1-bhk-apartment-for-sale-in-yemalur-bellandur-bangalore/8a9f03838a2f9ec1018a3027c10d3ef1/detail (Caused by NameResolutionError("HTTPSConnection(host='www.nobroker.in', port=443): Failed to resolve 'www.nobroker.in' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-26 01:38:34,030 [WARNING] HTML fetch failed https://www.nobroker.in/property/buy/2-bhk-apartment-for-sale-in-bommenahalli-bangalore/8aa9b6509c5786f2019c5a380a1a5c1d/detail: HTTPSConnectionPool(host='www.nobroker.in', port=443): Max retries exceeded with url: /property/buy/2-bhk-apartment-for-sale-in-bommenahalli-bangalore/8aa9b6509c5786f2019c5a380a1a5c1d/detail (Caused by NameResolutionError("HTTPSConnection(host='www.nobroker.in', port=443): Failed to resolve 'www.nobroker.in' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-26 01:38:34,362 [WARNING] HTML fetch failed https://www.nobroker.in/property/buy/2-bhk-apartment-for-sale-in-bommenahalli-bangalore/8aa9b6509c5786f2019c5a380a1a5c1d/detail#explore-nearby: HTTPSConnectionPool(host='www.nobroker.in', port=443): Max retries exceeded with url: /property/buy/2-bhk-apartment-for-sale-in-bommenahalli-bangalore/8aa9b6509c5786f2019c5a380a1a5c1d/detail (Caused by NameResolutionError("HTTPSConnection(host='www.nobroker.in', port=443): Failed to resolve 'www.nobroker.in' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-26 01:38:34,616 [WARNING] HTML fetch failed https://www.nobroker.in/property/buy/2-bhk-apartment-for-sale-in-godrej-splendour-bangalore/8aa9a3db9ca6d049019ca7c3a383287a/detail: HTTPSConnectionPool(host='www.nobroker.in', port=443): Max retries exceeded with url: /property/buy/2-bhk-apartment-for-sale-in-godrej-splendour-bangalore/8aa9a3db9ca6d049019ca7c3a383287a/detail (Caused by NameResolutionError("HTTPSConnection(host='www.nobroker.in', port=443): Failed to resolve 'www.nobroker.in' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-26 01:38:34,991 [WARNING] HTML fetch failed https://www.nobroker.in/property/buy/2-bhk-apartment-for-sale-in-godrej-splendour-bangalore/8aa9a3db9ca6d049019ca7c3a383287a/detail#explore-nearby: HTTPSConnectionPool(host='www.nobroker.in', port=443): Max retries exceeded with url: /property/buy/2-bhk-apartment-for-sale-in-godrej-splendour-bangalore/8aa9a3db9ca6d049019ca7c3a383287a/detail (Caused by NameResolutionError("HTTPSConnection(host='www.nobroker.in', port=443): Failed to resolve 'www.nobroker.in' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-26 01:38:35,133 [WARNING] HTML fetch failed https://www.nobroker.in/property/buy/2-bhk-apartment-for-sale-in-btm-layout-2nd-stage-bangalore/8aa9a4259c87e9a5019c88d3ce242721/detail: HTTPSConnectionPool(host='www.nobroker.in', port=443): Max retries exceeded with url: /property/buy/2-bhk-apartment-for-sale-in-btm-layout-2nd-stage-bangalore/8aa9a4259c87e9a5019c88d3ce242721/detail (Caused by NameResolutionError("HTTPSConnection(host='www.nobroker.in', port=443): Failed to resolve 'www.nobroker.in' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-26 01:38:35,246 [WARNING] HTML fetch failed https://www.nobroker.in/property/buy/2-bhk-apartment-for-sale-in-btm-layout-2nd-stage-bangalore/8aa9a4259c87e9a5019c88d3ce242721/detail#explore-nearby: HTTPSConnectionPool(host='www.nobroker.in', port=443): Max retries exceeded with url: /property/buy/2-bhk-apartment-for-sale-in-btm-layout-2nd-stage-bangalore/8aa9a4259c87e9a5019c88d3ce242721/detail (Caused by NameResolutionError("HTTPSConnection(host='www.nobroker.in', port=443): Failed to resolve 'www.nobroker.in' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-26 01:38:35,441 [WARNING] HTML fetch failed https://www.nobroker.in/property/buy/2-bhk-apartment-for-sale-in-electronic-city-phase-2-bangalore/8a9fad8a94fd49730194fd961eeb1030/detail: HTTPSConnectionPool(host='www.nobroker.in', port=443): Max retries exceeded with url: /property/buy/2-bhk-apartment-for-sale-in-electronic-city-phase-2-bangalore/8a9fad8a94fd49730194fd961eeb1030/detail (Caused by NameResolutionError("HTTPSConnection(host='www.nobroker.in', port=443): Failed to resolve 'www.nobroker.in' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-26 01:38:35,696 [WARNING] HTML fetch failed https://www.nobroker.in/property/buy/2-bhk-apartment-for-sale-in-electronic-city-phase-2-bangalore/8a9fad8a94fd49730194fd961eeb1030/detail#explore-nearby: HTTPSConnectionPool(host='www.nobroker.in', port=443): Max retries exceeded with url: /property/buy/2-bhk-apartment-for-sale-in-electronic-city-phase-2-bangalore/8a9fad8a94fd49730194fd961eeb1030/detail (Caused by NameResolutionError("HTTPSConnection(host='www.nobroker.in', port=443): Failed to resolve 'www.nobroker.in' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-26 01:38:36,076 [WARNING] HTML fetch failed https://www.nobroker.in/property/buy/2-bhk-apartment-for-sale-in-hebbal-bangalore/8aa9bd029ca37ca4019ca44b8b07594b/detail: HTTPSConnectionPool(host='www.nobroker.in', port=443): Max retries exceeded with url: /property/buy/2-bhk-apartment-for-sale-in-hebbal-bangalore/8aa9bd029ca37ca4019ca44b8b07594b/detail (Caused by NameResolutionError("HTTPSConnection(host='www.nobroker.in', port=443): Failed to resolve 'www.nobroker.in' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-26 01:38:36,514 [WARNING] HTML fetch failed https://www.nobroker.in/property/buy/2-bhk-apartment-for-sale-in-hebbal-bangalore/8aa9bd029ca37ca4019ca44b8b07594b/detail#explore-nearby: HTTPSConnectionPool(host='www.nobroker.in', port=443): Max retries exceeded with url: /property/buy/2-bhk-apartment-for-sale-in-hebbal-bangalore/8aa9bd029ca37ca4019ca44b8b07594b/detail (Caused by NameResolutionError("HTTPSConnection(host='www.nobroker.in', port=443): Failed to resolve 'www.nobroker.in' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-26 01:38:37,128 [WARNING] HTML fetch failed https://www.nobroker.in/property/buy/1-bhk-apartment-for-sale-in-singasandra-bangalore/8a9f9486988eef3301988f305c5d178f/detail: HTTPSConnectionPool(host='www.nobroker.in', port=443): Max retries exceeded with url: /property/buy/1-bhk-apartment-for-sale-in-singasandra-bangalore/8a9f9486988eef3301988f305c5d178f/detail (Caused by NameResolutionError("HTTPSConnection(host='www.nobroker.in', port=443): Failed to resolve 'www.nobroker.in' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-26 01:38:37,256 [WARNING] HTML fetch failed https://www.nobroker.in/property/buy/1-bhk-apartment-for-sale-in-singasandra-bangalore/8a9f9486988eef3301988f305c5d178f/detail#explore-nearby: HTTPSConnectionPool(host='www.nobroker.in', port=443): Max retries exceeded with url: /property/buy/1-bhk-apartment-for-sale-in-singasandra-bangalore/8a9f9486988eef3301988f305c5d178f/detail (Caused by NameResolutionError("HTTPSConnection(host='www.nobroker.in', port=443): Failed to resolve 'www.nobroker.in' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-26 01:38:37,450 [WARNING] HTML fetch failed https://www.nobroker.in/property/buy/2-bhk-apartment-for-sale-in-syndicate-bank-employees-housing-society-layout-bangalore/8aa9bbda9d18c0eb019d196812f647ca/detail: HTTPSConnectionPool(host='www.nobroker.in', port=443): Max retries exceeded with url: /property/buy/2-bhk-apartment-for-sale-in-syndicate-bank-employees-housing-society-layout-bangalore/8aa9bbda9d18c0eb019d196812f647ca/detail (Caused by NameResolutionError("HTTPSConnection(host='www.nobroker.in', port=443): Failed to resolve 'www.nobroker.in' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-26 01:38:37,624 [WARNING] HTML fetch failed https://www.nobroker.in/property/buy/2-bhk-apartment-for-sale-in-syndicate-bank-employees-housing-society-layout-bangalore/8aa9bbda9d18c0eb019d196812f647ca/detail#explore-nearby: HTTPSConnectionPool(host='www.nobroker.in', port=443): Max retries exceeded with url: /property/buy/2-bhk-apartment-for-sale-in-syndicate-bank-employees-housing-society-layout-bangalore/8aa9bbda9d18c0eb019d196812f647ca/detail (Caused by NameResolutionError("HTTPSConnection(host='www.nobroker.in', port=443): Failed to resolve 'www.nobroker.in' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-26 01:38:37,889 [WARNING] HTML fetch failed https://www.nobroker.in/property/buy/2-bhk-apartment-for-sale-in-akshayanagar-bangalore/8a9fa28994e623d60194e64e86d10ab3/detail: HTTPSConnectionPool(host='www.nobroker.in', port=443): Max retries exceeded with url: /property/buy/2-bhk-apartment-for-sale-in-akshayanagar-bangalore/8a9fa28994e623d60194e64e86d10ab3/detail (Caused by NameResolutionError("HTTPSConnection(host='www.nobroker.in', port=443): Failed to resolve 'www.nobroker.in' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-26 01:38:41,959 [INFO]   HTML page 2 | rows: 50
+2026-03-26 01:38:42,970 [INFO]   HTML page 3 | rows: 50
+2026-03-26 01:38:43,995 [INFO]   HTML page 4 | rows: 50
+2026-03-26 01:38:45,028 [INFO]   HTML page 5 | rows: 50
+2026-03-26 01:38:46,080 [INFO]   HTML page 6 | rows: 50
+2026-03-26 01:38:47,097 [INFO]   HTML page 7 | rows: 50
+2026-03-26 01:38:48,131 [INFO]   HTML page 8 | rows: 50
+2026-03-26 01:38:49,348 [INFO]   HTML page 9 | rows: 50
+2026-03-26 01:38:50,097 [INFO]   HTML page 10 | rows: 50
+2026-03-26 01:38:51,432 [INFO]   HTML page 11 | rows: 50
+2026-03-26 01:38:52,520 [INFO]   HTML page 12 | rows: 50
+2026-03-26 01:38:53,643 [INFO]   HTML page 13 | rows: 50
+2026-03-26 01:38:54,743 [INFO]   HTML page 14 | rows: 50
+2026-03-26 01:38:55,640 [INFO]   HTML page 15 | rows: 50
+2026-03-26 01:38:56,484 [INFO]   HTML page 16 | rows: 50
+2026-03-26 01:38:57,717 [INFO]   HTML page 17 | rows: 50
+2026-03-26 01:38:58,560 [INFO]   HTML page 18 | rows: 50
+2026-03-26 01:38:59,503 [INFO]   HTML page 19 | rows: 50
+2026-03-26 01:39:00,299 [INFO]   HTML page 20 | rows: 50
+2026-03-26 01:39:01,258 [INFO]   HTML page 21 | rows: 50
+2026-03-26 01:39:02,086 [INFO]   HTML page 22 | rows: 50
+2026-03-26 01:39:02,780 [INFO]   HTML page 23 | rows: 50
+2026-03-26 01:39:03,740 [INFO]   HTML page 24 | rows: 50
+2026-03-26 01:39:04,953 [INFO]   HTML page 25 | rows: 50
+2026-03-26 01:39:05,936 [INFO]   HTML page 26 | rows: 50
+2026-03-26 01:39:06,814 [INFO]   HTML page 27 | rows: 50
+2026-03-26 01:39:07,600 [INFO]   HTML page 28 | rows: 50
+2026-03-26 01:39:08,644 [INFO]   HTML page 29 | rows: 50
+2026-03-26 01:39:09,662 [INFO]   HTML page 30 | rows: 50
+2026-03-26 01:39:10,647 [INFO]   HTML page 31 | rows: 50
+2026-03-26 01:39:11,706 [INFO]   HTML page 32 | rows: 50
+2026-03-26 01:39:12,462 [INFO]   HTML page 33 | rows: 50
+2026-03-26 01:39:13,251 [INFO]   HTML page 34 | rows: 50
+2026-03-26 01:39:14,179 [INFO]   HTML page 35 | rows: 50
+2026-03-26 01:39:14,928 [INFO]   HTML page 36 | rows: 50
+2026-03-26 01:39:15,745 [INFO]   HTML page 37 | rows: 50
+2026-03-26 01:39:16,739 [INFO]   HTML page 38 | rows: 50
+2026-03-26 01:39:17,645 [INFO]   HTML page 39 | rows: 50
+2026-03-26 01:39:18,621 [INFO]   HTML page 40 | rows: 50
+2026-03-26 01:39:19,642 [INFO]   HTML page 41 | rows: 50
+2026-03-26 01:39:20,733 [INFO]   HTML page 42 | rows: 50
+2026-03-26 01:39:21,751 [INFO]   HTML page 43 | rows: 50
+2026-03-26 01:39:22,565 [INFO]   HTML page 44 | rows: 50
+2026-03-26 01:39:23,670 [INFO]   HTML page 45 | rows: 50
+2026-03-26 01:39:24,591 [INFO]   HTML page 46 | rows: 50
+2026-03-26 01:39:25,612 [INFO]   HTML page 47 | rows: 50
+2026-03-26 01:39:26,589 [INFO]   HTML page 48 | rows: 50
+2026-03-26 01:39:27,375 [INFO]   HTML page 49 | rows: 50
+2026-03-26 01:39:28,318 [INFO]   HTML page 50 | rows: 50
+2026-03-26 01:39:29,242 [INFO]   HTML page 51 | rows: 50
+2026-03-26 01:39:30,244 [INFO]   HTML page 52 | rows: 50
+2026-03-26 01:39:30,963 [INFO]   HTML page 53 | rows: 50
+2026-03-26 01:39:31,988 [INFO]   HTML page 54 | rows: 50
+2026-03-26 01:39:32,738 [INFO]   HTML page 55 | rows: 50
+2026-03-26 01:39:33,759 [INFO]   HTML page 56 | rows: 50
+2026-03-26 01:39:34,622 [INFO]   HTML page 57 | rows: 50
+2026-03-26 01:39:35,424 [INFO]   HTML page 58 | rows: 50
+2026-03-26 01:39:36,092 [INFO]   HTML page 59 | rows: 50
+2026-03-26 01:39:37,017 [INFO]   HTML page 60 | rows: 50
+2026-03-26 01:39:37,770 [INFO]   HTML page 61 | rows: 50
+2026-03-26 01:39:38,870 [INFO]   HTML page 62 | rows: 50
+2026-03-26 01:39:39,780 [INFO]   HTML page 63 | rows: 50
+2026-03-26 01:39:40,636 [INFO]   HTML page 64 | rows: 50
+2026-03-26 01:39:41,453 [INFO]   HTML page 65 | rows: 50
+2026-03-26 01:39:42,585 [INFO]   HTML page 66 | rows: 50
+2026-03-26 01:39:43,460 [INFO]   HTML page 67 | rows: 50
+2026-03-26 01:39:44,176 [INFO]   HTML page 68 | rows: 50
+2026-03-26 01:39:45,165 [INFO]   HTML page 69 | rows: 50
+2026-03-26 01:39:45,973 [INFO]   HTML page 70 | rows: 50
+2026-03-26 01:39:46,967 [INFO]   HTML page 71 | rows: 50
+2026-03-26 01:39:47,642 [INFO]   HTML page 72 | rows: 50
+2026-03-26 01:39:48,569 [INFO]   HTML page 73 | rows: 50
+2026-03-26 01:39:49,490 [INFO]   HTML page 74 | rows: 50
+2026-03-26 01:39:50,320 [INFO]   HTML page 75 | rows: 50
+2026-03-26 01:39:51,151 [INFO]   HTML page 76 | rows: 50
+2026-03-26 01:39:52,110 [INFO]   HTML page 77 | rows: 50
+2026-03-26 01:39:52,877 [INFO]   HTML page 78 | rows: 50
+2026-03-26 01:39:53,909 [INFO]   HTML page 79 | rows: 50
+2026-03-26 01:39:54,935 [INFO]   HTML page 80 | rows: 50
+2026-03-26 01:39:56,072 [INFO]   HTML page 81 | rows: 50
+2026-03-26 01:39:56,753 [INFO]   HTML page 82 | rows: 50
+2026-03-26 01:39:57,834 [INFO]   HTML page 83 | rows: 50
+2026-03-26 01:39:58,736 [INFO]   HTML page 84 | rows: 50
+2026-03-26 01:39:59,688 [INFO]   HTML page 85 | rows: 50
+2026-03-26 01:40:00,538 [INFO]   HTML page 86 | rows: 50
+2026-03-26 01:40:01,428 [INFO]   HTML page 87 | rows: 50
+2026-03-26 01:40:02,477 [INFO]   HTML page 88 | rows: 50
+2026-03-26 01:40:03,477 [INFO]   HTML page 89 | rows: 50
+2026-03-26 01:40:04,529 [INFO]   HTML page 90 | rows: 50
+2026-03-26 01:40:05,594 [INFO]   HTML page 91 | rows: 50
+2026-03-26 01:40:06,342 [INFO]   HTML page 92 | rows: 50
+2026-03-26 01:40:07,297 [INFO]   HTML page 93 | rows: 50
+2026-03-26 01:40:08,120 [INFO]   HTML page 94 | rows: 50
+2026-03-26 01:40:09,363 [INFO]   HTML page 95 | rows: 50
+2026-03-26 01:40:10,100 [INFO]   HTML page 96 | rows: 50
+2026-03-26 01:40:10,760 [INFO]   HTML page 97 | rows: 50
+2026-03-26 01:40:11,540 [INFO]   HTML page 98 | rows: 50
+2026-03-26 01:40:12,534 [INFO]   HTML page 99 | rows: 50
+2026-03-26 01:40:13,343 [INFO]   HTML page 100 | rows: 50
+2026-03-26 01:40:14,190 [INFO]   HTML page 101 | rows: 50
+2026-03-26 01:40:15,015 [INFO]   HTML page 102 | rows: 50
+2026-03-26 01:40:15,919 [INFO]   HTML page 103 | rows: 50
+2026-03-26 01:40:16,663 [INFO]   HTML page 104 | rows: 50
+2026-03-26 01:40:17,704 [INFO]   HTML page 105 | rows: 50
+2026-03-26 01:40:18,491 [INFO]   HTML page 106 | rows: 50
+2026-03-26 01:40:19,410 [INFO]   HTML page 107 | rows: 50
+2026-03-26 01:40:20,327 [INFO]   HTML page 108 | rows: 50
+2026-03-26 01:40:20,986 [INFO]   HTML page 109 | rows: 50
+2026-03-26 01:40:21,636 [INFO]   HTML page 110 | rows: 50

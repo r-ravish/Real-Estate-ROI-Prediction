@@ -1,0 +1,356 @@
+2026-03-25 02:37:33,648 [INFO] [Housing] 'sale' | target=2200
+2026-03-25 02:37:33,648 [INFO]   Page 1 | rows: 0
+2026-03-25 02:37:33,873 [WARNING]   Page error: 406 Client Error: Not Acceptable for url: https://housing.com/in/buy/searches/bangalore?f_propertyTypes=apartment,villa,independent-house,builder-floor&page=1
+2026-03-25 02:37:38,879 [INFO]   Page 2 | rows: 0
+2026-03-25 02:37:39,052 [WARNING]   Page error: 406 Client Error: Not Acceptable for url: https://housing.com/in/buy/searches/bangalore?f_propertyTypes=apartment,villa,independent-house,builder-floor&page=2
+2026-03-25 02:37:44,054 [INFO]   Page 3 | rows: 0
+2026-03-25 02:37:44,259 [WARNING]   Page error: 406 Client Error: Not Acceptable for url: https://housing.com/in/buy/searches/bangalore?f_propertyTypes=apartment,villa,independent-house,builder-floor&page=3
+2026-03-25 02:37:49,260 [INFO]   Page 4 | rows: 0
+2026-03-25 02:37:49,356 [WARNING]   Page error: 406 Client Error: Not Acceptable for url: https://housing.com/in/buy/searches/bangalore?f_propertyTypes=apartment,villa,independent-house,builder-floor&page=4
+2026-03-25 02:37:54,362 [INFO]   Page 5 | rows: 0
+2026-03-25 02:37:54,461 [WARNING]   Page error: 406 Client Error: Not Acceptable for url: https://housing.com/in/buy/searches/bangalore?f_propertyTypes=apartment,villa,independent-house,builder-floor&page=5
+2026-03-25 02:53:16,250 [INFO] [Housing] 'sale' | target=2000
+2026-03-25 02:53:16,251 [INFO]   Page 1 | rows: 0
+2026-03-25 02:53:16,539 [WARNING]   Page error: 406 Client Error: Not Acceptable for url: https://housing.com/in/buy/bangalore/bangalore?page=1
+2026-03-25 02:53:21,544 [INFO]   Page 2 | rows: 0
+2026-03-25 02:53:21,727 [WARNING]   Page error: 406 Client Error: Not Acceptable for url: https://housing.com/in/buy/bangalore/bangalore?page=2
+2026-03-25 02:53:26,732 [INFO]   Page 3 | rows: 0
+2026-03-25 02:53:28,011 [INFO]   No listings on page 3. Stopping.
+2026-03-25 02:53:28,011 [INFO] [Housing] 'sale' done — 0 rows
+2026-03-25 02:53:28,012 [INFO] [Housing] 'rent' | target=1000
+2026-03-25 02:53:28,012 [INFO]   Page 1 | rows: 0
+2026-03-25 02:53:28,360 [INFO]   No listings on page 1. Stopping.
+2026-03-25 02:53:28,360 [INFO] [Housing] 'rent' done — 0 rows
+2026-03-25 02:53:28,370 [INFO] Saved 0 rows → raw/scraped_housing.csv
+2026-03-25 02:54:53,492 [INFO] [Housing] 'sale' | target=2000
+2026-03-25 02:54:53,494 [INFO]   Page 1 | rows: 0
+2026-03-25 02:54:53,740 [INFO]   No listings on page 1. Stopping.
+2026-03-25 02:54:53,741 [INFO] [Housing] 'sale' done — 0 rows
+2026-03-25 02:54:55,695 [INFO] [Housing] 'rent' | target=1000
+2026-03-25 02:54:55,696 [INFO]   Page 1 | rows: 0
+2026-03-25 02:54:55,793 [INFO]   No listings on page 1. Stopping.
+2026-03-25 02:54:55,793 [INFO] [Housing] 'rent' done — 0 rows
+2026-03-25 02:54:55,803 [INFO] Saved 0 rows → raw/scraped_housing.csv
+2026-03-25 02:57:16,839 [INFO] [Housing] 'sale' | target=2000
+2026-03-25 02:57:16,840 [INFO]   Page 1 | rows: 0
+2026-03-25 02:57:17,019 [INFO]   No listings on page 1. Stopping.
+2026-03-25 02:57:17,019 [INFO] [Housing] 'sale' done — 0 rows
+2026-03-25 02:57:18,385 [INFO] [Housing] 'rent' | target=1000
+2026-03-25 02:57:18,385 [INFO]   Page 1 | rows: 0
+2026-03-25 02:57:18,907 [INFO]   No listings on page 1. Stopping.
+2026-03-25 02:57:18,908 [INFO] [Housing] 'rent' done — 0 rows
+2026-03-25 02:57:18,919 [INFO] Saved 0 rows → raw/scraped_housing.csv
+2026-03-26 01:27:25,224 [INFO] [Housing] 'sale' | target=1
+2026-03-26 01:27:25,228 [INFO]   Page 1 | rows: 0
+2026-03-26 01:27:27,423 [INFO]   No listings on page 1. Stopping.
+2026-03-26 01:27:27,423 [INFO] [Housing] 'sale' done — 0 rows
+2026-03-26 01:27:28,618 [INFO] [Housing] 'rent' | target=1
+2026-03-26 01:27:28,618 [INFO]   Page 1 | rows: 0
+2026-03-26 01:27:29,797 [INFO]   No listings on page 1. Stopping.
+2026-03-26 01:27:29,797 [INFO] [Housing] 'rent' done — 0 rows
+2026-03-26 01:27:29,831 [INFO] Saved 0 rows → raw/scraped_housing.csv
+2026-03-26 01:45:35,607 [INFO] [Housing] 'sale' | target=1
+2026-03-26 01:45:35,608 [INFO]   Page 1 | rows: 0
+2026-03-26 01:45:37,576 [INFO] [Housing] 'sale' done — 1 rows
+2026-03-26 01:45:37,580 [INFO] [Housing] 'rent' | target=1
+2026-03-26 01:45:37,580 [INFO]   Page 1 | rows: 0
+2026-03-26 01:45:38,032 [INFO]   No listings on page 1. Stopping.
+2026-03-26 01:45:38,033 [INFO] [Housing] 'rent' done — 0 rows
+2026-03-26 01:45:38,127 [INFO] Saved 1 rows → raw/scraped_housing.csv
+2026-03-26 01:48:26,896 [INFO] [Housing] 'sale' | target=2000
+2026-03-26 01:48:26,897 [INFO]   Page 1 | rows: 0
+2026-03-26 01:49:42,422 [INFO]   Page 2 | rows: 73
+2026-03-26 01:50:06,900 [INFO]   Page 3 | rows: 99
+2026-03-26 01:50:08,470 [INFO]   Checkpoint: 100 rows
+2026-03-26 01:50:35,350 [INFO]   Page 4 | rows: 127
+2026-03-26 01:51:01,202 [INFO]   Page 5 | rows: 153
+2026-03-26 01:51:27,401 [INFO]   Page 6 | rows: 180
+2026-03-26 01:51:47,840 [INFO]   Checkpoint: 200 rows
+2026-03-26 01:51:51,464 [INFO]   Page 7 | rows: 203
+2026-03-26 01:52:20,031 [INFO]   Page 8 | rows: 230
+2026-03-26 01:52:40,139 [INFO]   Page 9 | rows: 248
+2026-03-26 01:53:05,816 [INFO]   Page 10 | rows: 272
+2026-03-26 01:53:33,437 [INFO]   Checkpoint: 300 rows
+2026-03-26 01:53:33,767 [INFO]   Page 11 | rows: 300
+2026-03-26 01:53:53,963 [INFO]   Page 12 | rows: 319
+2026-03-26 01:54:21,525 [INFO]   Page 13 | rows: 346
+2026-03-26 01:54:49,097 [INFO]   Page 14 | rows: 372
+2026-03-26 01:55:18,202 [INFO]   Checkpoint: 400 rows
+2026-03-26 01:55:22,294 [INFO]   Page 15 | rows: 404
+2026-03-26 01:55:51,083 [INFO]   Page 16 | rows: 431
+2026-03-26 01:56:14,313 [INFO]   Page 17 | rows: 452
+2026-03-26 01:56:44,084 [INFO]   Page 18 | rows: 483
+2026-03-26 01:57:00,589 [INFO]   Checkpoint: 500 rows
+2026-03-26 01:57:16,296 [INFO]   Page 19 | rows: 515
+2026-03-26 01:57:47,936 [INFO]   Page 20 | rows: 550
+2026-03-26 01:58:16,494 [INFO]   Page 21 | rows: 581
+2026-03-26 01:58:34,714 [INFO]   Checkpoint: 600 rows
+2026-03-26 01:58:49,460 [INFO]   Page 22 | rows: 617
+2026-03-26 01:59:19,420 [INFO]   Page 23 | rows: 650
+2026-03-26 01:59:53,002 [INFO]   Page 24 | rows: 684
+2026-03-26 02:00:07,290 [INFO]   Checkpoint: 700 rows
+2026-03-26 02:00:19,825 [INFO]   Page 25 | rows: 714
+2026-03-26 02:00:47,510 [INFO]   Page 26 | rows: 746
+2026-03-26 02:01:17,555 [INFO]   Page 27 | rows: 779
+2026-03-26 02:01:37,550 [INFO]   Checkpoint: 800 rows
+2026-03-26 02:01:48,427 [INFO]   Page 28 | rows: 812
+2026-03-26 02:02:16,639 [INFO]   Page 29 | rows: 843
+2026-03-26 02:02:49,887 [INFO]   Page 30 | rows: 875
+2026-03-26 02:03:13,407 [INFO]   Checkpoint: 900 rows
+2026-03-26 02:03:20,119 [INFO]   Page 31 | rows: 908
+2026-03-26 02:03:49,410 [INFO]   Page 32 | rows: 938
+2026-03-26 02:04:17,587 [INFO]   Page 33 | rows: 968
+2026-03-26 02:04:47,827 [INFO]   Checkpoint: 1000 rows
+2026-03-26 02:04:49,740 [INFO]   Page 34 | rows: 1002
+2026-03-26 02:05:13,309 [INFO]   Page 35 | rows: 1025
+2026-03-26 02:05:53,358 [INFO]   Page 36 | rows: 1057
+2026-03-26 02:06:33,588 [INFO]   Page 37 | rows: 1084
+2026-03-26 02:06:51,892 [INFO]   Checkpoint: 1100 rows
+2026-03-26 02:07:08,912 [INFO]   Page 38 | rows: 1117
+2026-03-26 02:07:35,238 [INFO]   Page 39 | rows: 1145
+2026-03-26 02:08:08,126 [INFO]   Page 40 | rows: 1179
+2026-03-26 02:08:26,284 [INFO]   Checkpoint: 1200 rows
+2026-03-26 02:08:39,222 [INFO]   Page 41 | rows: 1213
+2026-03-26 02:09:13,184 [INFO]   Page 42 | rows: 1249
+2026-03-26 02:09:40,092 [INFO]   Page 43 | rows: 1278
+2026-03-26 02:10:01,595 [INFO]   Checkpoint: 1300 rows
+2026-03-26 02:10:11,373 [INFO]   Page 44 | rows: 1309
+2026-03-26 02:10:36,130 [INFO]   Page 45 | rows: 1339
+2026-03-26 02:11:03,292 [INFO]   Page 46 | rows: 1370
+2026-03-26 02:11:29,950 [INFO]   Checkpoint: 1400 rows
+2026-03-26 02:11:32,967 [INFO]   Page 47 | rows: 1403
+2026-03-26 02:12:05,689 [INFO]   Page 48 | rows: 1437
+2026-03-26 02:12:37,021 [INFO]   Page 49 | rows: 1470
+2026-03-26 02:13:04,216 [INFO]   Checkpoint: 1500 rows
+2026-03-26 02:13:06,662 [INFO]   Page 50 | rows: 1503
+2026-03-26 02:13:33,215 [INFO]   Page 51 | rows: 1533
+2026-03-26 02:14:01,263 [INFO]   Page 52 | rows: 1565
+2026-03-26 02:14:31,752 [INFO]   Page 53 | rows: 1598
+2026-03-26 02:14:34,504 [INFO]   Checkpoint: 1600 rows
+2026-03-26 02:15:05,878 [INFO]   Page 54 | rows: 1635
+2026-03-26 02:15:41,509 [INFO]   Page 55 | rows: 1671
+2026-03-26 02:16:08,044 [INFO]   Checkpoint: 1700 rows
+2026-03-26 02:16:10,877 [INFO]   Page 56 | rows: 1703
+2026-03-26 02:16:41,734 [INFO]   Page 57 | rows: 1737
+2026-03-26 02:17:20,641 [INFO]   Page 58 | rows: 1776
+2026-03-26 02:17:43,398 [INFO]   Checkpoint: 1800 rows
+2026-03-26 02:17:50,182 [INFO]   Page 59 | rows: 1807
+2026-03-26 02:18:23,087 [INFO]   Page 60 | rows: 1842
+2026-03-26 02:18:56,115 [INFO]   Page 61 | rows: 1878
+2026-03-26 02:19:17,631 [INFO]   Checkpoint: 1900 rows
+2026-03-26 02:19:35,205 [INFO]   Page 62 | rows: 1918
+2026-03-26 02:20:11,401 [INFO]   Page 63 | rows: 1957
+2026-03-26 02:20:44,267 [INFO]   Page 64 | rows: 1992
+2026-03-26 02:20:52,025 [INFO]   Checkpoint: 2000 rows
+2026-03-26 02:20:52,477 [INFO] [Housing] 'sale' done — 2000 rows
+2026-03-26 02:20:52,509 [INFO] [Housing] 'rent' | target=1500
+2026-03-26 02:20:52,509 [INFO]   Page 1 | rows: 0
+2026-03-26 02:20:53,157 [WARNING] Fetch failed https://housing.com/in/rent/16080128-550-sqft-1-bhk-independent-floor-on-rent-in-yeswanthpur-bengaluru-v2: HTTP Error 404: 
+2026-03-26 02:20:53,472 [WARNING] Fetch failed https://housing.com/in/rent/19253537-550-sqft-1-bhk-apartment-on-rent-in-brookefield-bengaluru: HTTP Error 404: 
+2026-03-26 02:20:54,034 [WARNING] Fetch failed https://housing.com/in/rent/18470117-550-sqft-1-bhk-apartment-on-rent-in-btm-layout-bengaluru: HTTP Error 404: 
+2026-03-26 02:20:54,522 [WARNING] Fetch failed https://housing.com/in/rent/18135610-560-sqft-1-bhk-apartment-on-rent-in-hsr-layout-bengaluru: HTTP Error 404: 
+2026-03-26 02:20:55,014 [WARNING] Fetch failed https://housing.com/in/rent/19681073-950-sqft-2-bhk-independent-house-on-rent-in-hsr-layout-bengaluru: HTTP Error 404: 
+2026-03-26 02:20:55,371 [WARNING] Fetch failed https://housing.com/in/rent/19600730-600-sqft-1-bhk-independent-house-on-rent-in-annapurneshwari-nagar-bengaluru: HTTP Error 404: 
+2026-03-26 02:20:55,748 [WARNING] Fetch failed https://housing.com/in/rent/19574995-1050-sqft-2-bhk-independent-house-on-rent-in-kalyan-nagar-bengaluru: HTTP Error 404: 
+2026-03-26 02:20:56,134 [WARNING] Fetch failed https://housing.com/in/rent/19265167-500-sqft-1-bhk-independent-house-on-rent-in-electronic-city-bengaluru: HTTP Error 404: 
+2026-03-26 02:20:56,955 [INFO]   Page 2 | rows: 8
+2026-03-26 02:20:57,675 [INFO]   Page 3 | rows: 8
+2026-03-26 02:20:58,129 [INFO]   Page 4 | rows: 8
+2026-03-26 02:20:58,748 [INFO]   Page 5 | rows: 8
+2026-03-26 02:20:59,313 [INFO]   Page 6 | rows: 8
+2026-03-26 02:20:59,893 [INFO]   Page 7 | rows: 8
+2026-03-26 02:21:00,661 [INFO]   Page 8 | rows: 8
+2026-03-26 02:21:01,215 [INFO]   Page 9 | rows: 8
+2026-03-26 02:21:02,050 [INFO]   Page 10 | rows: 8
+2026-03-26 02:21:02,479 [INFO]   Page 11 | rows: 8
+2026-03-26 02:21:03,225 [INFO]   Page 12 | rows: 8
+2026-03-26 02:21:03,870 [INFO]   Page 13 | rows: 8
+2026-03-26 02:21:04,527 [INFO]   Page 14 | rows: 8
+2026-03-26 02:21:05,261 [INFO]   Page 15 | rows: 8
+2026-03-26 02:21:05,759 [INFO]   Page 16 | rows: 8
+2026-03-26 02:21:06,430 [INFO]   Page 17 | rows: 8
+2026-03-26 02:21:07,282 [INFO]   Page 18 | rows: 8
+2026-03-26 02:21:08,201 [INFO]   Page 19 | rows: 8
+2026-03-26 02:21:08,743 [INFO]   Page 20 | rows: 8
+2026-03-26 02:21:09,631 [INFO]   Page 21 | rows: 8
+2026-03-26 02:21:10,165 [INFO]   Page 22 | rows: 8
+2026-03-26 02:21:10,686 [INFO]   Page 23 | rows: 8
+2026-03-26 02:21:11,340 [INFO]   Page 24 | rows: 8
+2026-03-26 02:21:11,812 [INFO]   Page 25 | rows: 8
+2026-03-26 02:21:12,665 [INFO]   Page 26 | rows: 8
+2026-03-26 02:21:13,388 [INFO]   Page 27 | rows: 8
+2026-03-26 02:21:13,760 [INFO]   Page 28 | rows: 8
+2026-03-26 02:21:14,325 [INFO]   Page 29 | rows: 8
+2026-03-26 02:21:14,950 [INFO]   Page 30 | rows: 8
+2026-03-26 02:21:15,715 [INFO]   Page 31 | rows: 8
+2026-03-26 02:21:16,254 [INFO]   Page 32 | rows: 8
+2026-03-26 02:21:17,213 [INFO]   Page 33 | rows: 8
+2026-03-26 02:21:17,693 [INFO]   Page 34 | rows: 8
+2026-03-26 02:21:18,215 [INFO]   Page 35 | rows: 8
+2026-03-26 02:21:18,648 [INFO]   Page 36 | rows: 8
+2026-03-26 02:21:19,305 [INFO]   Page 37 | rows: 8
+2026-03-26 02:21:19,678 [INFO]   Page 38 | rows: 8
+2026-03-26 02:21:20,249 [INFO]   Page 39 | rows: 8
+2026-03-26 02:21:20,785 [INFO]   Page 40 | rows: 8
+2026-03-26 02:21:21,183 [INFO]   Page 41 | rows: 8
+2026-03-26 02:21:21,810 [INFO]   Page 42 | rows: 8
+2026-03-26 02:21:22,516 [INFO]   Page 43 | rows: 8
+2026-03-26 02:21:23,326 [INFO]   Page 44 | rows: 8
+2026-03-26 02:21:23,983 [INFO]   Page 45 | rows: 8
+2026-03-26 02:21:24,661 [INFO]   Page 46 | rows: 8
+2026-03-26 02:21:25,330 [INFO]   Page 47 | rows: 8
+2026-03-26 02:21:25,971 [INFO]   Page 48 | rows: 8
+2026-03-26 02:21:26,472 [INFO]   Page 49 | rows: 8
+2026-03-26 02:21:27,093 [INFO]   Page 50 | rows: 8
+2026-03-26 02:21:27,671 [INFO]   Page 51 | rows: 8
+2026-03-26 02:21:28,193 [INFO]   Page 52 | rows: 8
+2026-03-26 02:21:28,707 [INFO]   Page 53 | rows: 8
+2026-03-26 02:21:29,313 [INFO]   Page 54 | rows: 8
+2026-03-26 02:21:29,905 [INFO]   Page 55 | rows: 8
+2026-03-26 02:21:30,377 [INFO]   Page 56 | rows: 8
+2026-03-26 02:21:30,931 [INFO]   Page 57 | rows: 8
+2026-03-26 02:21:31,714 [INFO]   Page 58 | rows: 8
+2026-03-26 02:21:32,508 [INFO]   Page 59 | rows: 8
+2026-03-26 02:21:33,210 [INFO]   Page 60 | rows: 8
+2026-03-26 02:21:33,742 [INFO]   Page 61 | rows: 8
+2026-03-26 02:21:34,498 [INFO]   Page 62 | rows: 8
+2026-03-26 02:21:35,345 [INFO]   Page 63 | rows: 8
+2026-03-26 02:21:35,860 [INFO]   Page 64 | rows: 8
+2026-03-26 02:21:36,340 [INFO]   Page 65 | rows: 8
+2026-03-26 02:21:36,734 [INFO]   Page 66 | rows: 8
+2026-03-26 02:21:37,467 [INFO]   Page 67 | rows: 8
+2026-03-26 02:21:38,287 [INFO]   Page 68 | rows: 8
+2026-03-26 02:21:38,931 [INFO]   Page 69 | rows: 8
+2026-03-26 02:21:39,515 [INFO]   Page 70 | rows: 8
+2026-03-26 02:21:40,000 [INFO]   Page 71 | rows: 8
+2026-03-26 02:21:40,510 [INFO]   Page 72 | rows: 8
+2026-03-26 02:21:40,956 [INFO]   Page 73 | rows: 8
+2026-03-26 02:21:41,377 [INFO]   Page 74 | rows: 8
+2026-03-26 02:21:41,963 [INFO]   Page 75 | rows: 8
+2026-03-26 02:21:42,566 [INFO]   Page 76 | rows: 8
+2026-03-26 02:21:43,038 [INFO]   Page 77 | rows: 8
+2026-03-26 02:21:43,529 [INFO]   Page 78 | rows: 8
+2026-03-26 02:21:44,222 [INFO]   Page 79 | rows: 8
+2026-03-26 02:21:44,965 [INFO]   Page 80 | rows: 8
+2026-03-26 02:21:45,743 [INFO]   Page 81 | rows: 8
+2026-03-26 02:21:46,358 [INFO]   Page 82 | rows: 8
+2026-03-26 02:21:47,075 [INFO]   Page 83 | rows: 8
+2026-03-26 02:21:47,916 [INFO]   Page 84 | rows: 8
+2026-03-26 02:21:48,525 [INFO]   Page 85 | rows: 8
+2026-03-26 02:21:49,231 [INFO]   Page 86 | rows: 8
+2026-03-26 02:21:50,022 [INFO]   Page 87 | rows: 8
+2026-03-26 02:21:50,637 [INFO]   Page 88 | rows: 8
+2026-03-26 02:21:51,323 [INFO]   Page 89 | rows: 8
+2026-03-26 02:21:52,193 [INFO]   Page 90 | rows: 8
+2026-03-26 02:21:52,734 [INFO]   Page 91 | rows: 8
+2026-03-26 02:21:53,392 [INFO]   Page 92 | rows: 8
+2026-03-26 02:21:53,871 [INFO]   Page 93 | rows: 8
+2026-03-26 02:21:54,615 [INFO]   Page 94 | rows: 8
+2026-03-26 02:21:55,344 [INFO]   Page 95 | rows: 8
+2026-03-26 02:21:55,846 [INFO]   Page 96 | rows: 8
+2026-03-26 02:21:56,295 [INFO]   Page 97 | rows: 8
+2026-03-26 02:21:56,720 [INFO]   Page 98 | rows: 8
+2026-03-26 02:21:57,303 [INFO]   Page 99 | rows: 8
+2026-03-26 02:21:58,028 [INFO]   Page 100 | rows: 8
+2026-03-26 02:21:58,815 [INFO]   Page 101 | rows: 8
+2026-03-26 02:21:59,387 [INFO]   Page 102 | rows: 8
+2026-03-26 02:22:00,031 [INFO]   Page 103 | rows: 8
+2026-03-26 02:22:00,815 [INFO]   Page 104 | rows: 8
+2026-03-26 02:22:01,290 [INFO]   Page 105 | rows: 8
+2026-03-26 02:22:01,686 [INFO]   Page 106 | rows: 8
+2026-03-26 02:22:02,300 [INFO]   Page 107 | rows: 8
+2026-03-26 02:22:03,119 [INFO]   Page 108 | rows: 8
+2026-03-26 02:22:03,530 [INFO]   Page 109 | rows: 8
+2026-03-26 02:22:04,007 [INFO]   Page 110 | rows: 8
+2026-03-26 02:22:04,615 [INFO]   Page 111 | rows: 8
+2026-03-26 02:22:05,172 [INFO]   Page 112 | rows: 8
+2026-03-26 02:22:05,928 [INFO]   Page 113 | rows: 8
+2026-03-26 02:22:06,423 [INFO]   Page 114 | rows: 8
+2026-03-26 02:22:06,944 [INFO]   Page 115 | rows: 8
+2026-03-26 02:22:07,336 [INFO]   Page 116 | rows: 8
+2026-03-26 02:22:07,923 [INFO]   Page 117 | rows: 8
+2026-03-26 02:22:08,647 [INFO]   Page 118 | rows: 8
+2026-03-26 02:22:09,135 [INFO]   Page 119 | rows: 8
+2026-03-26 02:22:09,588 [INFO]   Page 120 | rows: 8
+2026-03-26 02:22:10,238 [INFO]   Page 121 | rows: 8
+2026-03-26 02:22:10,662 [INFO]   Page 122 | rows: 8
+2026-03-26 02:22:11,037 [INFO]   Page 123 | rows: 8
+2026-03-26 02:22:11,487 [INFO]   Page 124 | rows: 8
+2026-03-26 02:22:12,426 [INFO]   Page 125 | rows: 8
+2026-03-26 02:22:13,227 [INFO]   Page 126 | rows: 8
+2026-03-26 02:22:13,956 [INFO]   Page 127 | rows: 8
+2026-03-26 02:22:14,605 [INFO]   Page 128 | rows: 8
+2026-03-26 02:22:15,288 [INFO]   Page 129 | rows: 8
+2026-03-26 02:22:15,960 [INFO]   Page 130 | rows: 8
+2026-03-26 02:22:16,774 [INFO]   Page 131 | rows: 8
+2026-03-26 02:22:17,216 [INFO]   Page 132 | rows: 8
+2026-03-26 02:22:17,695 [INFO]   Page 133 | rows: 8
+2026-03-26 02:22:18,438 [INFO]   Page 134 | rows: 8
+2026-03-26 02:22:18,842 [INFO]   Page 135 | rows: 8
+2026-03-26 02:22:19,293 [INFO]   Page 136 | rows: 8
+2026-03-26 02:22:19,742 [INFO]   Page 137 | rows: 8
+2026-03-26 02:22:20,445 [INFO]   Page 138 | rows: 8
+2026-03-26 02:22:20,844 [INFO]   Page 139 | rows: 8
+2026-03-26 02:22:21,338 [INFO]   Page 140 | rows: 8
+2026-03-26 02:22:21,750 [INFO]   Page 141 | rows: 8
+2026-03-26 02:22:22,327 [INFO]   Page 142 | rows: 8
+2026-03-26 02:22:22,715 [INFO]   Page 143 | rows: 8
+2026-03-26 02:22:23,433 [INFO]   Page 144 | rows: 8
+2026-03-26 02:22:24,127 [INFO]   Page 145 | rows: 8
+2026-03-26 02:22:24,694 [INFO]   Page 146 | rows: 8
+2026-03-26 02:22:25,489 [INFO]   Page 147 | rows: 8
+2026-03-26 02:22:26,063 [INFO]   Page 148 | rows: 8
+2026-03-26 02:22:26,756 [INFO]   Page 149 | rows: 8
+2026-03-26 02:22:27,343 [INFO]   Page 150 | rows: 8
+2026-03-26 02:22:27,916 [INFO]   Page 151 | rows: 8
+2026-03-26 02:22:28,468 [INFO]   Page 152 | rows: 8
+2026-03-26 02:22:29,206 [INFO]   Page 153 | rows: 8
+2026-03-26 02:22:29,671 [INFO]   Page 154 | rows: 8
+2026-03-26 02:22:30,353 [INFO]   Page 155 | rows: 8
+2026-03-26 02:22:31,043 [INFO]   Page 156 | rows: 8
+2026-03-26 02:22:31,494 [INFO]   Page 157 | rows: 8
+2026-03-26 02:22:32,065 [INFO]   Page 158 | rows: 8
+2026-03-26 02:22:32,446 [INFO]   Page 159 | rows: 8
+2026-03-26 02:22:33,099 [INFO]   Page 160 | rows: 8
+2026-03-26 02:22:33,710 [INFO]   Page 161 | rows: 8
+2026-03-26 02:22:34,347 [INFO]   Page 162 | rows: 8
+2026-03-26 02:22:35,070 [INFO]   Page 163 | rows: 8
+2026-03-26 02:22:35,736 [INFO]   Page 164 | rows: 8
+2026-03-26 02:22:36,450 [INFO]   Page 165 | rows: 8
+2026-03-26 02:22:37,095 [INFO]   Page 166 | rows: 8
+2026-03-26 02:22:37,795 [INFO]   Page 167 | rows: 8
+2026-03-26 02:22:38,516 [INFO]   Page 168 | rows: 8
+2026-03-26 02:22:39,131 [INFO]   Page 169 | rows: 8
+2026-03-26 02:22:39,873 [INFO]   Page 170 | rows: 8
+2026-03-26 02:22:40,548 [INFO]   Page 171 | rows: 8
+2026-03-26 02:22:41,209 [INFO]   Page 172 | rows: 8
+2026-03-26 02:22:41,894 [INFO]   Page 173 | rows: 8
+2026-03-26 02:22:42,487 [INFO]   Page 174 | rows: 8
+2026-03-26 02:22:43,152 [INFO]   Page 175 | rows: 8
+2026-03-26 02:22:43,871 [INFO]   Page 176 | rows: 8
+2026-03-26 02:22:44,466 [INFO]   Page 177 | rows: 8
+2026-03-26 02:22:44,933 [INFO]   Page 178 | rows: 8
+2026-03-26 02:22:45,439 [INFO]   Page 179 | rows: 8
+2026-03-26 02:22:45,839 [INFO]   Page 180 | rows: 8
+2026-03-26 02:22:46,521 [INFO]   Page 181 | rows: 8
+2026-03-26 02:22:47,267 [INFO]   Page 182 | rows: 8
+2026-03-26 02:22:47,879 [INFO]   Page 183 | rows: 8
+2026-03-26 02:22:48,332 [INFO]   Page 184 | rows: 8
+2026-03-26 02:22:48,830 [INFO]   Page 185 | rows: 8
+2026-03-26 02:22:49,536 [INFO]   Page 186 | rows: 8
+2026-03-26 02:22:50,080 [INFO]   Page 187 | rows: 8
+2026-03-26 02:22:50,777 [INFO]   Page 188 | rows: 8
+2026-03-26 02:22:51,352 [INFO]   Page 189 | rows: 8
+2026-03-26 02:22:51,868 [INFO]   Page 190 | rows: 8
+2026-03-26 02:22:52,448 [INFO]   Page 191 | rows: 8
+2026-03-26 02:22:53,298 [INFO]   Page 192 | rows: 8
+2026-03-26 02:22:53,821 [INFO]   Page 193 | rows: 8
+2026-03-26 02:22:54,585 [INFO]   Page 194 | rows: 8
+2026-03-26 02:22:55,055 [INFO]   Page 195 | rows: 8
+2026-03-26 02:22:55,483 [INFO]   Page 196 | rows: 8
+2026-03-26 02:22:56,047 [INFO]   Page 197 | rows: 8
+2026-03-26 02:22:56,491 [INFO]   Page 198 | rows: 8
+2026-03-26 02:22:57,177 [INFO]   Page 199 | rows: 8
+2026-03-26 02:22:57,633 [INFO]   Page 200 | rows: 8
+2026-03-26 02:22:58,068 [INFO] [Housing] 'rent' done — 8 rows
+2026-03-26 02:22:58,285 [INFO] Saved 2008 rows → raw/scraped_housing.csv

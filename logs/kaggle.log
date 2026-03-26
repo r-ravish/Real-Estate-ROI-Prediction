@@ -1,0 +1,38 @@
+2026-03-26 02:32:17,076 [INFO] Downloading: daman1209arora/bengaluru-house-data
+2026-03-26 02:32:18,278 [ERROR]   FAILED: 
+2026-03-26 02:32:18,279 [WARNING] Skipping daman1209arora/bengaluru-house-data
+2026-03-26 02:32:18,286 [INFO] Downloading: PromptCloudHQ/real-estate-data-from-99acres-housing-magicbricks
+2026-03-26 02:32:18,876 [ERROR]   FAILED: 
+2026-03-26 02:32:18,876 [WARNING] Skipping PromptCloudHQ/real-estate-data-from-99acres-housing-magicbricks
+2026-03-26 02:32:18,883 [INFO] Downloading: srinuti/house-prices-in-india
+2026-03-26 02:32:19,500 [ERROR]   FAILED: 
+2026-03-26 02:32:19,500 [WARNING] Skipping srinuti/house-prices-in-india
+2026-03-26 02:32:19,507 [INFO] Downloading: ruchi798/house-prices-india
+2026-03-26 02:32:20,109 [ERROR]   FAILED: 
+2026-03-26 02:32:20,109 [WARNING] Skipping ruchi798/house-prices-india
+2026-03-26 02:32:20,109 [ERROR] No Kaggle data loaded. Check kaggle.json setup.
+2026-03-26 02:36:07,702 [INFO] Downloading: daman1209arora/bengaluru-house-data
+2026-03-26 02:36:09,259 [ERROR]   FAILED: 
+2026-03-26 02:36:09,260 [WARNING] Skipping daman1209arora/bengaluru-house-data
+2026-03-26 02:36:09,263 [INFO] Downloading: PromptCloudHQ/real-estate-data-from-99acres-housing-magicbricks
+2026-03-26 02:36:09,825 [ERROR]   FAILED: 
+2026-03-26 02:36:09,826 [WARNING] Skipping PromptCloudHQ/real-estate-data-from-99acres-housing-magicbricks
+2026-03-26 02:36:09,826 [INFO] Downloading: srinuti/house-prices-in-india
+2026-03-26 02:36:11,320 [ERROR]   FAILED: 
+2026-03-26 02:36:11,320 [WARNING] Skipping srinuti/house-prices-in-india
+2026-03-26 02:36:11,320 [INFO] Downloading: ruchi798/house-prices-india
+2026-03-26 02:36:12,731 [ERROR]   FAILED: 
+2026-03-26 02:36:12,731 [WARNING] Skipping ruchi798/house-prices-india
+2026-03-26 02:36:12,731 [ERROR] No Kaggle data loaded. Check kaggle.json setup.
+2026-03-26 02:45:21,637 [INFO] Downloading: amitabhajoy/bengaluru-house-price-data
+2026-03-26 02:45:25,053 [INFO]   OK → raw/kaggle_downloads/bengaluru_house_data
+2026-03-26 02:45:25,055 [INFO]   Loading raw: raw/kaggle_downloads/bengaluru_house_data/._Bengaluru_House_Data.csv
+2026-03-26 02:45:25,063 [ERROR]   Failed to load raw/kaggle_downloads/bengaluru_house_data/._Bengaluru_House_Data.csv: 'utf-8' codec can't decode byte 0xb0 in position 37: invalid start byte
+2026-03-26 02:45:25,065 [INFO]   Loading raw: raw/kaggle_downloads/bengaluru_house_data/Bengaluru_House_Data.csv
+2026-03-26 02:45:25,081 [INFO]     13320 rows × 12 cols
+2026-03-26 02:45:25,086 [INFO] Downsampled combined Kaggle dataset to 2500 rows.
+2026-03-26 02:45:25,086 [INFO] 
+Kaggle combined: 2500 rows × 12 columns
+2026-03-26 02:45:25,089 [INFO] Sources: {'kaggle_bengaluru_house_data': 2500}
+2026-03-26 02:45:25,089 [INFO] Columns (messy, unaligned): ['area_type', 'availability', 'location', 'size', 'society', 'total_sqft', 'bath', 'balcony', 'price', 'source', 'kaggle_file', 'scraped_at']
+2026-03-26 02:45:25,099 [INFO] Raw combined saved → converted/kaggle_combined.csv

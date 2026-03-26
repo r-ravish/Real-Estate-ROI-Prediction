@@ -1,0 +1,26 @@
+# Dataset files - ignoring to avoid bloating the repo and exceeding GitHub file limits
+raw/*.csv
+raw/*.json
+converted/*.csv
+final/*.csv
+02_kaggle/*.csv
+03_synthetic/*.csv
+
+# Python environments and cache
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook artifacts
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+._*

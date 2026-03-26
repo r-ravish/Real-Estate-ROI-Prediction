@@ -1,0 +1,6 @@
+2026-03-25 02:28:18,548 [ERROR] Input file not found: raw/scraped_commonfloor.csv
+2026-03-25 02:28:18,548 [ERROR] Run 01_scrapers/commonfloor_scraper.py first.
+2026-03-25 02:36:38,834 [INFO] Loading: raw/scraped_commonfloor.csv
+2026-03-25 02:36:38,865 [INFO]   Loaded 750 rows x 40 columns
+2026-03-25 02:36:38,904 [INFO]   Processed 500/750 rows ...
+2026-03-25 02:36:38,958 [INFO] Saved 750 rows -> converted/commonfloor_flat.csv

@@ -1,0 +1,176 @@
+2026-03-24 16:21:27,816 [INFO] [MagicBricks] Starting 'sale' | target=2500
+2026-03-24 16:21:27,816 [INFO]   Page 1 | rows so far: 0
+2026-03-24 16:24:29,605 [INFO]   Page 2 | rows so far: 38
+2026-03-24 16:27:10,393 [INFO]   Page 3 | rows so far: 68
+2026-03-24 16:29:58,800 [INFO]   Page 4 | rows so far: 98
+2026-03-24 16:30:09,661 [INFO]   Checkpoint saved: 100 rows
+2026-03-24 16:32:42,571 [INFO]   Page 5 | rows so far: 128
+2026-03-24 16:35:42,072 [INFO]   Page 6 | rows so far: 158
+2026-03-24 16:36:57,274 [INFO]   Page 7 | rows so far: 170
+2026-03-24 16:37:22,466 [INFO]   Page 8 | rows so far: 174
+2026-03-24 16:39:26,353 [INFO]   Page 9 | rows so far: 195
+2026-03-24 16:39:52,063 [INFO]   Checkpoint saved: 200 rows
+2026-03-24 16:42:12,579 [INFO]   Page 10 | rows so far: 225
+2026-03-24 16:45:04,666 [INFO]   Page 11 | rows so far: 255
+2026-03-24 16:48:13,198 [INFO]   Page 12 | rows so far: 285
+2026-03-24 16:49:28,120 [INFO]   Checkpoint saved: 300 rows
+2026-03-24 16:50:50,172 [INFO]   Page 13 | rows so far: 314
+2026-03-24 16:53:40,583 [INFO]   Page 14 | rows so far: 344
+2026-03-24 16:56:42,457 [INFO]   Page 15 | rows so far: 374
+2026-03-24 16:59:09,809 [INFO]   Checkpoint saved: 400 rows
+2026-03-24 16:59:35,881 [INFO]   Page 16 | rows so far: 404
+2026-03-24 17:02:29,669 [INFO]   Page 17 | rows so far: 433
+2026-03-24 17:05:25,626 [INFO]   Page 18 | rows so far: 463
+2026-03-24 17:08:33,919 [INFO]   Page 19 | rows so far: 493
+2026-03-24 17:09:19,618 [INFO]   Checkpoint saved: 500 rows
+2026-03-24 17:11:21,720 [INFO]   Page 20 | rows so far: 523
+2026-03-24 17:14:08,682 [INFO]   Page 21 | rows so far: 553
+2026-03-24 17:16:57,338 [INFO]   Page 22 | rows so far: 583
+2026-03-24 17:18:43,739 [INFO]   Checkpoint saved: 600 rows
+2026-03-24 17:19:53,359 [INFO]   Page 23 | rows so far: 613
+2026-03-24 17:22:39,244 [INFO]   Page 24 | rows so far: 643
+2026-03-24 17:25:35,267 [INFO]   Page 25 | rows so far: 673
+2026-03-24 17:28:06,582 [INFO]   Checkpoint saved: 700 rows
+2026-03-24 17:28:31,692 [INFO]   Page 26 | rows so far: 703
+2026-03-24 17:31:21,239 [INFO]   Page 27 | rows so far: 733
+2026-03-24 17:34:05,297 [INFO]   Page 28 | rows so far: 763
+2026-03-24 17:36:39,252 [INFO]   Page 29 | rows so far: 793
+2026-03-24 17:37:14,631 [INFO]   Checkpoint saved: 800 rows
+2026-03-24 17:39:14,209 [INFO]   Page 30 | rows so far: 823
+2026-03-24 17:41:56,635 [INFO]   Page 31 | rows so far: 853
+2026-03-24 17:45:20,229 [INFO]   Page 32 | rows so far: 883
+2026-03-24 17:47:05,292 [INFO]   Checkpoint saved: 900 rows
+2026-03-24 17:48:28,943 [INFO]   Page 33 | rows so far: 913
+2026-03-24 17:51:10,473 [INFO]   Page 34 | rows so far: 942
+2026-03-24 17:53:51,222 [INFO]   Page 35 | rows so far: 972
+2026-03-24 17:56:26,370 [INFO]   Checkpoint saved: 1000 rows
+2026-03-24 17:56:40,345 [INFO]   Page 36 | rows so far: 1002
+2026-03-24 17:59:12,953 [INFO]   Page 37 | rows so far: 1032
+2026-03-24 18:01:55,763 [INFO]   Page 38 | rows so far: 1062
+2026-03-24 18:04:39,635 [INFO]   Page 39 | rows so far: 1092
+2026-03-24 18:05:25,137 [INFO]   Checkpoint saved: 1100 rows
+2026-03-24 18:08:00,286 [INFO]   Page 40 | rows so far: 1122
+2026-03-24 18:11:38,348 [INFO]   Page 41 | rows so far: 1152
+2026-03-24 18:14:56,876 [INFO]   Page 42 | rows so far: 1182
+2026-03-24 18:16:38,256 [INFO]   Checkpoint saved: 1200 rows
+2026-03-24 18:17:38,137 [INFO]   Page 43 | rows so far: 1212
+2026-03-24 18:20:16,055 [INFO]   Page 44 | rows so far: 1242
+2026-03-24 18:23:11,791 [INFO]   Page 45 | rows so far: 1272
+2026-03-24 18:25:45,009 [INFO]   Checkpoint saved: 1300 rows
+2026-03-24 18:26:00,086 [INFO]   Page 46 | rows so far: 1302
+2026-03-24 18:28:42,598 [INFO]   Page 47 | rows so far: 1332
+2026-03-24 18:31:27,205 [INFO]   Page 48 | rows so far: 1362
+2026-03-24 18:34:05,753 [INFO]   Page 49 | rows so far: 1392
+2026-03-24 18:34:49,663 [INFO]   Checkpoint saved: 1400 rows
+2026-03-24 18:36:45,268 [INFO]   Page 50 | rows so far: 1422
+2026-03-24 18:39:28,906 [INFO]   Page 51 | rows so far: 1452
+2026-03-24 18:42:22,797 [INFO]   Page 52 | rows so far: 1481
+2026-03-24 18:43:55,448 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/3-BHK-1629-Sq-ft-Multistorey-Apartment-FOR-Sale-Sarjapur-Road-in-Bangalore&id=4d423833383237333033: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Read timed out. (read timeout=15)
+2026-03-24 18:43:58,249 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/4-BHK-4910-Sq-ft-Villa-FOR-Sale-Devanahalli-in-Bangalore&id=4d423833363335333837: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Max retries exceeded with url: /propertyDetails/4-BHK-4910-Sq-ft-Villa-FOR-Sale-Devanahalli-in-Bangalore&id=4d423833363335333837 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x127f3a5a0>: Failed to resolve 'www.magicbricks.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-24 18:44:00,226 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/8-BHK-1561-Sq-ft-Multistorey-Apartment-FOR-Sale-Huvinayakanahalli-in-Bangalore&id=4d423833333436363137: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Max retries exceeded with url: /propertyDetails/8-BHK-1561-Sq-ft-Multistorey-Apartment-FOR-Sale-Huvinayakanahalli-in-Bangalore&id=4d423833333436363137 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x140638410>: Failed to resolve 'www.magicbricks.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-24 18:44:03,071 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/2-BHK-1200-Sq-ft-Multistorey-Apartment-FOR-Sale-HRBR-Layout-in-Bangalore&id=4d423833343236313433: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Max retries exceeded with url: /propertyDetails/2-BHK-1200-Sq-ft-Multistorey-Apartment-FOR-Sale-HRBR-Layout-in-Bangalore&id=4d423833343236313433 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x127f38260>: Failed to resolve 'www.magicbricks.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-24 18:44:05,090 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/2-BHK-1217-Sq-ft-Multistorey-Apartment-FOR-Sale-Chokkanahalli-in-Bangalore&id=4d423833333238353133: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Max retries exceeded with url: /propertyDetails/2-BHK-1217-Sq-ft-Multistorey-Apartment-FOR-Sale-Chokkanahalli-in-Bangalore&id=4d423833333238353133 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x127f385c0>: Failed to resolve 'www.magicbricks.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-24 18:44:07,031 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/4-BHK-3133-Sq-ft-Multistorey-Apartment-FOR-Sale-Bannerghatta-Main-Road-in-Bangalore&id=4d423833343238313835: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Max retries exceeded with url: /propertyDetails/4-BHK-3133-Sq-ft-Multistorey-Apartment-FOR-Sale-Bannerghatta-Main-Road-in-Bangalore&id=4d423833343238313835 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x127f3bf80>: Failed to resolve 'www.magicbricks.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-24 18:44:08,951 [INFO]   Checkpoint saved: 1500 rows
+2026-03-24 18:44:08,953 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/4-BHK-2100-Sq-ft-Villa-FOR-Sale-Nandi-hills-in-Bangalore&id=4d423733383833363339: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Max retries exceeded with url: /propertyDetails/4-BHK-2100-Sq-ft-Villa-FOR-Sale-Nandi-hills-in-Bangalore&id=4d423733383833363339 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x1272cb6e0>: Failed to resolve 'www.magicbricks.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-24 18:44:10,671 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/2-BHK-1058-Sq-ft-Multistorey-Apartment-FOR-Sale-Tumkur-Road-in-Bangalore&id=4d423833353833323239: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Max retries exceeded with url: /propertyDetails/2-BHK-1058-Sq-ft-Multistorey-Apartment-FOR-Sale-Tumkur-Road-in-Bangalore&id=4d423833353833323239 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x1272cbce0>: Failed to resolve 'www.magicbricks.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-24 18:44:13,401 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/3-BHK-3000-Sq-ft-Multistorey-Apartment-FOR-Sale-Sai-Baba-Temple-Road-in-Bangalore&id=4d423736303033333135: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Max retries exceeded with url: /propertyDetails/3-BHK-3000-Sq-ft-Multistorey-Apartment-FOR-Sale-Sai-Baba-Temple-Road-in-Bangalore&id=4d423736303033333135 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x1272c8a70>: Failed to resolve 'www.magicbricks.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-24 18:44:22,082 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/5-BHK-3359-Sq-ft-Multistorey-Apartment-FOR-Sale-Doddakannelli-in-Bangalore&id=4d423832313839383135: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Max retries exceeded with url: /propertyDetails/5-BHK-3359-Sq-ft-Multistorey-Apartment-FOR-Sale-Doddakannelli-in-Bangalore&id=4d423832313839383135 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x12766e900>: Failed to resolve 'www.magicbricks.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-24 18:44:24,061 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/3-BHK-1730-Sq-ft-Multistorey-Apartment-FOR-Sale-Kaikondrahalli-in-Bangalore&id=4d423833343535393133: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Max retries exceeded with url: /propertyDetails/3-BHK-1730-Sq-ft-Multistorey-Apartment-FOR-Sale-Kaikondrahalli-in-Bangalore&id=4d423833343535393133 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x1272cb6b0>: Failed to resolve 'www.magicbricks.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-24 18:44:25,904 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/3-BHK-1388-Sq-ft-Multistorey-Apartment-FOR-Sale-Thyvakanahally-in-Bangalore&id=4d423832343235383431: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Max retries exceeded with url: /propertyDetails/3-BHK-1388-Sq-ft-Multistorey-Apartment-FOR-Sale-Thyvakanahally-in-Bangalore&id=4d423832343235383431 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x1272cb2c0>: Failed to resolve 'www.magicbricks.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-24 18:44:27,509 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/2-BHK-1175-Sq-ft-Multistorey-Apartment-FOR-Sale-Gunjur-Doddakannelli-Road-in-Bangalore&id=4d423830333338303733: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Max retries exceeded with url: /propertyDetails/2-BHK-1175-Sq-ft-Multistorey-Apartment-FOR-Sale-Gunjur-Doddakannelli-Road-in-Bangalore&id=4d423830333338303733 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x1272cb650>: Failed to resolve 'www.magicbricks.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-24 18:44:30,357 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/6-BHK-1175-Sq-ft-Residential-House-FOR-Sale-A-narayanapura-Extension-in-Bangalore&id=4d423635303933303837: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Max retries exceeded with url: /propertyDetails/6-BHK-1175-Sq-ft-Residential-House-FOR-Sale-A-narayanapura-Extension-in-Bangalore&id=4d423635303933303837 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x1272cb9e0>: Failed to resolve 'www.magicbricks.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-24 18:44:31,994 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/2-BHK-1289-Sq-ft-Multistorey-Apartment-FOR-Sale-in-Bangalore&id=4d423830303432353737: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Max retries exceeded with url: /propertyDetails/2-BHK-1289-Sq-ft-Multistorey-Apartment-FOR-Sale-in-Bangalore&id=4d423830303432353737 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x1272cb1d0>: Failed to resolve 'www.magicbricks.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-24 18:44:33,607 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/2-BHK-1366-Sq-ft-Multistorey-Apartment-FOR-Sale-Mathikere-in-Bangalore&id=4d423833363834323835: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Max retries exceeded with url: /propertyDetails/2-BHK-1366-Sq-ft-Multistorey-Apartment-FOR-Sale-Mathikere-in-Bangalore&id=4d423833363834323835 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x1272ca540>: Failed to resolve 'www.magicbricks.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-24 18:44:36,737 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/4-BHK-4758-Sq-ft-Villa-FOR-Sale-Hoodi-in-Bangalore&id=4d423832383732313437: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Max retries exceeded with url: /propertyDetails/4-BHK-4758-Sq-ft-Villa-FOR-Sale-Hoodi-in-Bangalore&id=4d423832383732313437 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x1272c87a0>: Failed to resolve 'www.magicbricks.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-24 18:44:40,831 [INFO]   Page 53 | rows so far: 1511
+2026-03-24 18:44:40,838 [WARNING]   Search page error: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Max retries exceeded with url: /property-for-sale/residential-real-estate?proptype=Multistorey-Apartment,Builder-Floor-Apartment,Penthouse,Studio-Apartment,Residential-House,Villa&cityName=Bangalore&BudgetMin=500000&BudgetMax=100000000&page=53 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x14063bce0>: Failed to resolve 'www.magicbricks.com' ([Errno 8] nodename nor servname provided, or not known)")). Retry after 5s.
+2026-03-24 18:44:45,843 [INFO]   Page 54 | rows so far: 1511
+2026-03-24 18:44:45,848 [WARNING]   Search page error: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Max retries exceeded with url: /property-for-sale/residential-real-estate?proptype=Multistorey-Apartment,Builder-Floor-Apartment,Penthouse,Studio-Apartment,Residential-House,Villa&cityName=Bangalore&BudgetMin=500000&BudgetMax=100000000&page=54 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x1272cae70>: Failed to resolve 'www.magicbricks.com' ([Errno 8] nodename nor servname provided, or not known)")). Retry after 5s.
+2026-03-24 18:44:50,853 [INFO]   Page 55 | rows so far: 1511
+2026-03-24 18:48:43,307 [INFO]   Page 56 | rows so far: 1541
+2026-03-24 18:52:43,035 [INFO]   Page 57 | rows so far: 1571
+2026-03-24 18:56:01,090 [INFO]   Checkpoint saved: 1600 rows
+2026-03-24 18:56:11,300 [INFO]   Page 58 | rows so far: 1601
+2026-03-24 18:59:29,429 [INFO]   Page 59 | rows so far: 1631
+2026-03-24 19:03:16,142 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/6-BHK-2800-Sq-ft-Residential-House-FOR-Sale-H-Gurumurthy-Reddy-Colony-in-Bangalore&id=4d423739343935313937: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Read timed out.
+2026-03-24 19:04:29,941 [INFO]   Page 60 | rows so far: 1661
+2026-03-24 19:05:12,481 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/9000-Sq-ft-Studio-Apartment-FOR-Sale-Electronic-City-in-Bangalore&id=4d423831303836323735: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Read timed out. (read timeout=15)
+2026-03-24 19:06:18,256 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/2-BHK-1067-Sq-ft-Multistorey-Apartment-FOR-Sale-Magadi-Main-Road-in-Bangalore&id=4d423833343035393637: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Read timed out. (read timeout=15)
+2026-03-24 19:08:12,251 [INFO]   Page 61 | rows so far: 1691
+2026-03-24 19:09:16,442 [INFO]   Checkpoint saved: 1700 rows
+2026-03-24 19:11:30,218 [INFO]   Page 62 | rows so far: 1721
+2026-03-24 19:14:07,473 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/4-BHK-750-Sq-ft-Builder-Floor-Apartment-FOR-Sale-Laggere-in-Bangalore&id=4d423833383234333331: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Read timed out.
+2026-03-24 19:14:57,260 [INFO]   Page 63 | rows so far: 1751
+2026-03-24 19:18:20,103 [INFO]   Page 64 | rows so far: 1781
+2026-03-24 19:20:10,622 [INFO]   Checkpoint saved: 1800 rows
+2026-03-24 19:21:09,124 [INFO]   Page 65 | rows so far: 1811
+2026-03-24 19:24:07,767 [INFO]   Page 66 | rows so far: 1841
+2026-03-24 19:27:00,686 [INFO]   Page 67 | rows so far: 1870
+2026-03-24 19:29:38,770 [INFO]   Page 68 | rows so far: 1897
+2026-03-24 19:29:54,569 [INFO]   Checkpoint saved: 1900 rows
+2026-03-24 19:32:02,819 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/2-BHK-1230-Sq-ft-Multistorey-Apartment-FOR-Sale-Sarjapur-Road-in-Bangalore&id=4d423638313931323437: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Read timed out. (read timeout=15)
+2026-03-24 19:32:27,247 [INFO]   Page 69 | rows so far: 1927
+2026-03-24 19:35:19,059 [INFO]   Page 70 | rows so far: 1957
+2026-03-24 19:38:05,304 [INFO]   Page 71 | rows so far: 1987
+2026-03-24 19:39:16,808 [INFO]   Checkpoint saved: 2000 rows
+2026-03-24 19:40:40,902 [INFO]   Page 72 | rows so far: 2017
+2026-03-24 19:43:16,410 [INFO]   Page 73 | rows so far: 2047
+2026-03-24 19:44:04,568 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/3-BHK-2000-Sq-ft-Multistorey-Apartment-FOR-Sale-Sarjapur-Road-in-Bangalore&id=4d423638313435333037: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Read timed out. (read timeout=15)
+2026-03-24 19:45:53,820 [INFO]   Page 74 | rows so far: 2075
+2026-03-24 19:48:02,989 [INFO]   Checkpoint saved: 2100 rows
+2026-03-24 19:48:33,820 [INFO]   Page 75 | rows so far: 2105
+2026-03-24 19:51:27,752 [INFO]   Page 76 | rows so far: 2135
+2026-03-24 19:54:21,321 [INFO]   Page 77 | rows so far: 2165
+2026-03-24 19:57:15,182 [INFO]   Page 78 | rows so far: 2195
+2026-03-24 19:57:41,732 [INFO]   Checkpoint saved: 2200 rows
+2026-03-24 20:00:01,903 [INFO]   Page 79 | rows so far: 2225
+2026-03-24 20:02:47,548 [INFO]   Page 80 | rows so far: 2255
+2026-03-24 20:05:26,819 [INFO]   Page 81 | rows so far: 2285
+2026-03-24 20:06:52,368 [INFO]   Checkpoint saved: 2300 rows
+2026-03-24 20:08:07,392 [INFO]   Page 82 | rows so far: 2315
+2026-03-24 20:10:39,806 [INFO]   Page 83 | rows so far: 2345
+2026-03-24 20:13:20,369 [INFO]   Page 84 | rows so far: 2375
+2026-03-24 20:15:52,854 [INFO]   Checkpoint saved: 2400 rows
+2026-03-24 20:16:22,326 [INFO]   Page 85 | rows so far: 2405
+2026-03-24 20:18:59,864 [INFO]   Page 86 | rows so far: 2435
+2026-03-24 20:21:57,423 [INFO]   Page 87 | rows so far: 2465
+2026-03-24 20:24:32,339 [INFO]   Page 88 | rows so far: 2495
+2026-03-24 20:25:00,629 [INFO]   Checkpoint saved: 2500 rows
+2026-03-24 20:25:03,581 [INFO] [MagicBricks] 'sale' done — 2500 rows
+2026-03-24 20:25:03,597 [INFO] [MagicBricks] Starting 'rent' | target=2000
+2026-03-24 20:25:03,597 [INFO]   Page 1 | rows so far: 0
+2026-03-24 20:27:56,094 [INFO]   Page 2 | rows so far: 41
+2026-03-24 20:30:08,070 [INFO]   Page 3 | rows so far: 71
+2026-03-24 20:32:21,991 [INFO]   Checkpoint saved: 100 rows
+2026-03-24 20:32:27,937 [INFO]   Page 4 | rows so far: 101
+2026-03-24 20:34:49,413 [INFO]   Page 5 | rows so far: 131
+2026-03-24 20:37:14,801 [INFO]   Page 6 | rows so far: 161
+2026-03-24 20:39:47,120 [INFO]   Page 7 | rows so far: 191
+2026-03-24 20:40:33,396 [INFO]   Checkpoint saved: 200 rows
+2026-03-24 20:42:18,427 [INFO]   Page 8 | rows so far: 221
+2026-03-24 20:44:13,028 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/1-BHK-650-Sq-ft-Builder-Floor-Apartment-FOR-Rent-whitefield-in-Bangalore&id=4d423833393236393337: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Read timed out. (read timeout=15)
+2026-03-24 20:46:17,359 [INFO]   Page 9 | rows so far: 251
+2026-03-24 20:49:07,907 [INFO]   Page 10 | rows so far: 281
+2026-03-24 20:50:40,526 [INFO]   Checkpoint saved: 300 rows
+2026-03-24 20:51:37,327 [INFO]   Page 11 | rows so far: 311
+2026-03-24 20:54:17,596 [INFO]   Page 12 | rows so far: 341
+2026-03-24 20:56:47,164 [INFO]   Page 13 | rows so far: 371
+2026-03-24 20:59:16,137 [INFO]   Checkpoint saved: 400 rows
+2026-03-24 20:59:22,701 [INFO]   Page 14 | rows so far: 401
+2026-03-24 21:01:55,121 [INFO]   Page 15 | rows so far: 431
+2026-03-24 21:04:22,743 [INFO]   Page 16 | rows so far: 461
+2026-03-24 21:06:58,270 [INFO]   Page 17 | rows so far: 491
+2026-03-24 21:07:48,161 [INFO]   Checkpoint saved: 500 rows
+2026-03-24 21:09:39,069 [INFO]   Page 18 | rows so far: 521
+2026-03-24 21:12:23,638 [INFO]   Page 19 | rows so far: 551
+2026-03-24 21:14:05,873 [WARNING] Fetch failed https://www.magicbricks.com/propertyDetails/3-BHK-1200-Sq-ft-Residential-House-FOR-Rent-in-Bangalore&id=4d423833383939343331: HTTPSConnectionPool(host='www.magicbricks.com', port=443): Read timed out. (read timeout=15)
+2026-03-24 21:15:27,041 [INFO]   Page 20 | rows so far: 581
+2026-03-24 21:17:12,098 [INFO]   Checkpoint saved: 600 rows
+2026-03-26 01:28:48,818 [INFO] [MagicBricks] Starting 'sale' | target=2
+2026-03-26 01:28:48,819 [INFO]   Page 1 | rows so far: 0
+2026-03-26 01:29:05,888 [INFO] [MagicBricks] 'sale' done — 2 rows
+2026-03-26 01:29:05,897 [INFO] [MagicBricks] Starting 'rent' | target=2
+2026-03-26 01:29:05,897 [INFO]   Page 1 | rows so far: 0
+2026-03-26 01:29:18,686 [INFO] [MagicBricks] 'rent' done — 2 rows
+2026-03-26 01:29:18,730 [INFO] Saved 4 rows → raw/scraped_magicbricks.csv

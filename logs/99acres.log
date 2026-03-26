@@ -1,0 +1,125 @@
+2026-03-25 03:01:08,942 [INFO] [99acres] 'sale' | target=2200
+2026-03-25 03:01:08,942 [INFO]   Page 1 | rows: 0
+2026-03-25 03:01:09,086 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/search/property/buy/residential-in-bangalore?preference=S&area_unit=1&res_com=R&page_no=1
+2026-03-25 03:01:14,092 [INFO]   Page 2 | rows: 0
+2026-03-25 03:01:14,179 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/search/property/buy/residential-in-bangalore?preference=S&area_unit=1&res_com=R&page_no=2
+2026-03-25 03:01:19,185 [INFO]   Page 3 | rows: 0
+2026-03-25 03:01:19,350 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/search/property/buy/residential-in-bangalore?preference=S&area_unit=1&res_com=R&page_no=3
+2026-03-25 03:01:24,355 [INFO]   Page 4 | rows: 0
+2026-03-25 03:01:24,438 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/search/property/buy/residential-in-bangalore?preference=S&area_unit=1&res_com=R&page_no=4
+2026-03-25 03:01:29,443 [INFO]   Page 5 | rows: 0
+2026-03-25 03:01:29,520 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/search/property/buy/residential-in-bangalore?preference=S&area_unit=1&res_com=R&page_no=5
+2026-03-25 03:01:34,526 [INFO]   Page 6 | rows: 0
+2026-03-25 03:01:34,617 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/search/property/buy/residential-in-bangalore?preference=S&area_unit=1&res_com=R&page_no=6
+2026-03-25 03:01:39,622 [INFO]   Page 7 | rows: 0
+2026-03-25 03:01:39,800 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/search/property/buy/residential-in-bangalore?preference=S&area_unit=1&res_com=R&page_no=7
+2026-03-25 03:01:44,806 [INFO]   Page 8 | rows: 0
+2026-03-25 03:01:44,899 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/search/property/buy/residential-in-bangalore?preference=S&area_unit=1&res_com=R&page_no=8
+2026-03-26 01:04:58,705 [INFO] [99acres] 'sale' | target=2
+2026-03-26 01:04:58,709 [INFO]   Page 1 | rows: 0
+2026-03-26 01:04:59,725 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/property-in-bangalore-ffid-page-1
+2026-03-26 01:05:04,733 [INFO]   Page 2 | rows: 0
+2026-03-26 01:05:05,108 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/property-in-bangalore-ffid-page-2
+2026-03-26 01:05:10,111 [INFO]   Page 3 | rows: 0
+2026-03-26 01:05:10,453 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/property-in-bangalore-ffid-page-3
+2026-03-26 01:05:15,457 [INFO]   Page 4 | rows: 0
+2026-03-26 01:05:15,754 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/property-in-bangalore-ffid-page-4
+2026-03-26 01:05:41,907 [INFO] [99acres] 'sale' | target=2
+2026-03-26 01:05:41,907 [INFO]   Page 1 | rows: 0
+2026-03-26 01:05:42,176 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/property-in-bangalore-ffid-page-1
+2026-03-26 01:05:47,200 [INFO]   Page 2 | rows: 0
+2026-03-26 01:05:47,888 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/property-in-bangalore-ffid-page-2
+2026-03-26 01:06:30,103 [INFO] [99acres] 'sale' | target=2
+2026-03-26 01:06:30,104 [INFO]   Page 1 | rows: 0
+2026-03-26 01:06:30,686 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/property-in-bangalore-ffid-page-1
+2026-03-26 01:06:35,726 [INFO]   Page 2 | rows: 0
+2026-03-26 01:07:29,260 [INFO] [99acres] 'sale' | target=2
+2026-03-26 01:07:29,261 [INFO]   Page 1 | rows: 0
+2026-03-26 01:07:39,660 [INFO] [99acres] 'sale' done — 2 rows
+2026-03-26 01:07:39,668 [INFO] [99acres] 'rent' | target=2
+2026-03-26 01:07:39,668 [INFO]   Page 1 | rows: 0
+2026-03-26 01:07:48,680 [INFO] [99acres] 'rent' done — 2 rows
+2026-03-26 01:07:48,716 [INFO] Saved 4 rows → raw/scraped_99acres.csv
+2026-03-26 01:11:51,722 [INFO] [99acres] 'sale' | target=2200
+2026-03-26 01:11:51,723 [INFO]   Page 1 | rows: 0
+2026-03-26 01:13:19,681 [WARNING] Fetch failed https://www.99acres.com/1-bhk-flats-in-bangalore-ffid: HTTP Error 417: 
+2026-03-26 01:13:20,927 [WARNING] Fetch failed https://www.99acres.com/2-bhk-flats-in-bangalore-ffid: HTTP Error 417: 
+2026-03-26 01:13:22,526 [WARNING] Fetch failed https://www.99acres.com/3-bhk-flats-in-bangalore-ffid: HTTP Error 417: 
+2026-03-26 01:13:23,651 [WARNING] Fetch failed https://www.99acres.com/4-bhk-flats-in-bangalore-ffid: HTTP Error 417: 
+2026-03-26 01:13:24,803 [WARNING] Fetch failed https://www.99acres.com/4-plus-bhk-flats-in-bangalore-ffid: HTTP Error 417: 
+2026-03-26 01:13:25,871 [WARNING] Fetch failed https://www.99acres.com/1-bhk-independent-house-in-bangalore-ffid: HTTP Error 417: 
+2026-03-26 01:13:27,192 [WARNING] Fetch failed https://www.99acres.com/2-bhk-independent-house-in-bangalore-ffid: HTTP Error 417: 
+2026-03-26 01:13:28,372 [WARNING] Fetch failed https://www.99acres.com/3-bhk-independent-house-in-bangalore-ffid: HTTP Error 417: 
+2026-03-26 01:13:29,264 [WARNING] Fetch failed https://www.99acres.com/4-bhk-independent-house-in-bangalore-ffid: HTTP Error 417: 
+2026-03-26 01:13:30,506 [WARNING] Fetch failed https://www.99acres.com/4-plus-bhk-independent-house-in-bangalore-ffid: HTTP Error 417: 
+2026-03-26 01:13:31,330 [WARNING] Fetch failed https://www.99acres.com/flats-in-bangalore-1-crore-to-1-point-5-crores-ffid: HTTP Error 417: 
+2026-03-26 01:13:32,771 [WARNING] Fetch failed https://www.99acres.com/flats-in-bangalore-2-crores-to-3-crores-ffid: HTTP Error 417: 
+2026-03-26 01:13:33,974 [WARNING] Fetch failed https://www.99acres.com/flats-in-bangalore-1-point-5-crores-to-2-crores-ffid: HTTP Error 417: 
+2026-03-26 01:13:35,174 [WARNING] Fetch failed https://www.99acres.com/flats-in-bangalore-60-lakhs-to-75-lakhs-ffid: HTTP Error 417: 
+2026-03-26 01:13:35,892 [WARNING] Fetch failed https://www.99acres.com/flats-in-bangalore-3-crores-to-5-crores-ffid: HTTP Error 417: 
+2026-03-26 01:13:36,978 [WARNING] Fetch failed https://www.99acres.com/flats-in-bangalore-75-lakhs-to-90-lakhs-ffid: HTTP Error 417: 
+2026-03-26 01:13:38,128 [WARNING] Fetch failed https://www.99acres.com/independent-house-in-bangalore-3-crores-to-5-crores-ffid: HTTP Error 417: 
+2026-03-26 01:13:39,808 [WARNING] Fetch failed https://www.99acres.com/independent-house-in-bangalore-5-crores-to-10-crores-ffid: Failed to perform, curl: (23) Failure writing output to destination, passed 13 returned 0. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-03-26 01:13:41,074 [WARNING] Fetch failed https://www.99acres.com/flats-in-bangalore-5-crores-to-10-crores-ffid: HTTP Error 417: 
+2026-03-26 01:13:42,399 [WARNING] Fetch failed https://www.99acres.com/independent-house-in-bangalore-2-crores-to-3-crores-ffid: HTTP Error 417: 
+2026-03-26 01:13:43,746 [WARNING] Fetch failed https://www.99acres.com/flats-in-bangalore-50-lakhs-to-60-lakhs-ffid: Failed to perform, curl: (23) Failure writing output to destination, passed 13 returned 0. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-03-26 01:16:12,370 [INFO] [99acres] 'sale' | target=2200
+2026-03-26 01:16:12,370 [INFO]   Page 1 | rows: 0
+2026-03-26 01:16:13,997 [WARNING]   Search page error: HTTP Error 417: 
+2026-03-26 01:16:19,002 [INFO]   Page 2 | rows: 0
+2026-03-26 01:16:19,585 [WARNING]   Search page error: HTTP Error 417: 
+2026-03-26 01:16:24,591 [INFO]   Page 3 | rows: 0
+2026-03-26 01:16:25,082 [WARNING]   Search page error: HTTP Error 417: 
+2026-03-26 01:16:30,086 [INFO]   Page 4 | rows: 0
+2026-03-26 01:16:31,107 [WARNING]   Search page error: HTTP Error 417: 
+2026-03-26 01:17:21,678 [INFO] [99acres] 'sale' | target=2200
+2026-03-26 01:17:21,678 [INFO]   Page 1 | rows: 0
+2026-03-26 01:17:21,834 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/property-in-bangalore-ffid
+2026-03-26 01:17:21,835 [INFO]   Sleeping for 15 seconds to avoid rate limiting...
+2026-03-26 01:17:36,975 [INFO]   Page 1 | rows: 0
+2026-03-26 01:17:37,174 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/property-in-bangalore-ffid
+2026-03-26 01:17:37,174 [INFO]   Sleeping for 15 seconds to avoid rate limiting...
+2026-03-26 01:17:52,212 [INFO]   Page 1 | rows: 0
+2026-03-26 01:17:52,877 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/property-in-bangalore-ffid
+2026-03-26 01:17:52,877 [INFO]   Sleeping for 15 seconds to avoid rate limiting...
+2026-03-26 01:18:07,918 [INFO]   Page 1 | rows: 0
+2026-03-26 01:18:08,151 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/property-in-bangalore-ffid
+2026-03-26 01:18:08,151 [INFO]   Sleeping for 15 seconds to avoid rate limiting...
+2026-03-26 01:18:23,220 [INFO]   Page 1 | rows: 0
+2026-03-26 01:18:23,525 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/property-in-bangalore-ffid
+2026-03-26 01:18:23,525 [INFO]   Sleeping for 15 seconds to avoid rate limiting...
+2026-03-26 01:18:38,570 [INFO]   Page 1 | rows: 0
+2026-03-26 01:18:38,698 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/property-in-bangalore-ffid
+2026-03-26 01:18:38,698 [INFO]   Sleeping for 15 seconds to avoid rate limiting...
+2026-03-26 01:18:53,738 [INFO]   Page 1 | rows: 0
+2026-03-26 01:18:53,941 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/property-in-bangalore-ffid
+2026-03-26 01:18:53,941 [INFO]   Sleeping for 15 seconds to avoid rate limiting...
+2026-03-26 01:19:08,990 [INFO]   Page 1 | rows: 0
+2026-03-26 01:19:09,096 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/property-in-bangalore-ffid
+2026-03-26 01:19:09,096 [INFO]   Sleeping for 15 seconds to avoid rate limiting...
+2026-03-26 01:24:40,141 [INFO] [99acres] 'sale' | target=2200
+2026-03-26 01:24:40,142 [INFO]   Page 1 | rows: 0
+2026-03-26 01:24:40,335 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/property-in-bangalore-ffid
+2026-03-26 01:24:40,335 [INFO]   Sleeping for 15 seconds to avoid rate limiting...
+2026-03-26 01:25:06,423 [INFO] [99acres] 'sale' | target=2200
+2026-03-26 01:25:06,423 [INFO]   Page 1 | rows: 0
+2026-03-26 01:25:06,830 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/property-in-bangalore-ffid
+2026-03-26 01:25:06,830 [INFO]   Sleeping for 15 seconds to avoid rate limiting...
+2026-03-26 01:25:23,349 [INFO] [99acres] 'sale' | target=2200
+2026-03-26 01:25:23,350 [INFO]   Page 1 | rows: 0
+2026-03-26 01:25:23,756 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/property-in-bangalore-ffid
+2026-03-26 01:25:23,756 [INFO]   Sleeping for 15 seconds to avoid rate limiting...
+2026-03-26 01:25:38,798 [INFO]   Page 1 | rows: 0
+2026-03-26 01:25:39,150 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/property-in-bangalore-ffid
+2026-03-26 01:25:39,150 [INFO]   Sleeping for 15 seconds to avoid rate limiting...
+2026-03-26 01:25:54,194 [INFO]   Page 1 | rows: 0
+2026-03-26 01:25:54,831 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/property-in-bangalore-ffid
+2026-03-26 01:25:54,831 [INFO]   Sleeping for 15 seconds to avoid rate limiting...
+2026-03-26 01:26:09,885 [INFO]   Page 1 | rows: 0
+2026-03-26 01:26:13,457 [INFO]   Page 2 | rows: 1
+2026-03-26 01:26:14,161 [INFO]   No listings on page 2. Stopping.
+2026-03-26 01:26:14,161 [INFO] [99acres] 'sale' done — 1 rows
+2026-03-26 01:26:14,179 [INFO] [99acres] 'rent' | target=1800
+2026-03-26 01:26:14,179 [INFO]   Page 1 | rows: 0
+2026-03-26 01:26:14,462 [WARNING]   Search page error: 403 Client Error: Forbidden for url: https://www.99acres.com/property-for-rent-in-bangalore-ffid
+2026-03-26 01:26:14,462 [INFO]   Sleeping for 15 seconds to avoid rate limiting...

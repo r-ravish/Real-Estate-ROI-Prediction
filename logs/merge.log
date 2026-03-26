@@ -1,0 +1,115 @@
+2026-03-25 02:28:20,329 [INFO] 
+Found 2 raw CSV files:
+2026-03-25 02:28:20,329 [INFO]   converted/._magicbricks_flat.csv
+2026-03-25 02:28:20,329 [INFO]   converted/magicbricks_flat.csv
+2026-03-25 02:28:20,329 [INFO] Loading: converted/._magicbricks_flat.csv
+2026-03-25 02:28:20,331 [ERROR]   FAILED to load converted/._magicbricks_flat.csv: 'utf-8' codec can't decode byte 0xb0 in position 37: invalid start byte
+2026-03-25 02:28:20,332 [INFO] Loading: converted/magicbricks_flat.csv
+2026-03-25 02:28:20,449 [INFO]   → 3078 rows × 70 columns
+2026-03-25 02:28:20,449 [INFO] 
+Stacking all dataframes …
+2026-03-25 02:28:20,449 [INFO] 
+Master dataset (RAW, unclean):
+2026-03-25 02:28:20,449 [INFO]   Total rows    : 3,078
+2026-03-25 02:28:20,449 [INFO]   Total columns : 70
+2026-03-25 02:28:20,599 [INFO] 
+Saved → final/bangalore_realestate_master_RAW.csv
+2026-03-26 02:26:42,065 [INFO] 
+Found 7 raw CSV files:
+2026-03-26 02:26:42,066 [INFO]   converted/._dataset.csv
+2026-03-26 02:26:42,066 [INFO]   converted/._housing_flat.csv
+2026-03-26 02:26:42,066 [INFO]   converted/commonfloor_flat.csv
+2026-03-26 02:26:42,066 [INFO]   converted/dataset.csv
+2026-03-26 02:26:42,066 [INFO]   converted/housing_flat.csv
+2026-03-26 02:26:42,066 [INFO]   converted/magicbricks_flat.csv
+2026-03-26 02:26:42,066 [INFO]   converted/squareyards_flat.csv
+2026-03-26 02:26:42,066 [INFO] Loading: converted/._dataset.csv
+2026-03-26 02:26:42,071 [ERROR]   FAILED to load converted/._dataset.csv: 'utf-8' codec can't decode byte 0xb0 in position 37: invalid start byte
+2026-03-26 02:26:42,072 [INFO] Loading: converted/._housing_flat.csv
+2026-03-26 02:26:42,072 [ERROR]   FAILED to load converted/._housing_flat.csv: 'utf-8' codec can't decode byte 0xb0 in position 37: invalid start byte
+2026-03-26 02:26:42,072 [INFO] Loading: converted/commonfloor_flat.csv
+2026-03-26 02:26:42,094 [INFO]   → 750 rows × 70 columns
+2026-03-26 02:26:42,095 [INFO] Loading: converted/dataset.csv
+2026-03-26 02:26:42,299 [INFO]   → 4565 rows × 70 columns
+2026-03-26 02:26:42,299 [INFO] Loading: converted/housing_flat.csv
+2026-03-26 02:26:42,371 [INFO]   → 2008 rows × 70 columns
+2026-03-26 02:26:42,371 [INFO] Loading: converted/magicbricks_flat.csv
+2026-03-26 02:26:42,506 [INFO]   → 3078 rows × 70 columns
+2026-03-26 02:26:42,506 [INFO] Loading: converted/squareyards_flat.csv
+2026-03-26 02:26:42,547 [INFO]   → 737 rows × 70 columns
+2026-03-26 02:26:42,547 [INFO] 
+Stacking all dataframes …
+2026-03-26 02:26:42,550 [INFO] 
+Master dataset (RAW, unclean):
+2026-03-26 02:26:42,550 [INFO]   Total rows    : 11,138
+2026-03-26 02:26:42,550 [INFO]   Total columns : 70
+2026-03-26 02:26:43,062 [INFO] 
+Saved → final/scraped_dataset.csv
+2026-03-26 02:47:50,746 [INFO] 
+Found 7 raw CSV files:
+2026-03-26 02:47:50,746 [INFO]   converted/._kaggle_combined.csv
+2026-03-26 02:47:50,747 [INFO]   converted/commonfloor_flat.csv
+2026-03-26 02:47:50,747 [INFO]   converted/dataset.csv
+2026-03-26 02:47:50,747 [INFO]   converted/housing_flat.csv
+2026-03-26 02:47:50,747 [INFO]   converted/kaggle_combined.csv
+2026-03-26 02:47:50,747 [INFO]   converted/magicbricks_flat.csv
+2026-03-26 02:47:50,747 [INFO]   converted/squareyards_flat.csv
+2026-03-26 02:47:50,747 [INFO] Loading: converted/._kaggle_combined.csv
+2026-03-26 02:47:50,751 [ERROR]   FAILED to load converted/._kaggle_combined.csv: 'utf-8' codec can't decode byte 0xb0 in position 37: invalid start byte
+2026-03-26 02:47:50,752 [INFO] Loading: converted/commonfloor_flat.csv
+2026-03-26 02:47:50,773 [INFO]   → 750 rows × 70 columns
+2026-03-26 02:47:50,773 [INFO] Loading: converted/dataset.csv
+2026-03-26 02:47:50,960 [INFO]   → 4565 rows × 70 columns
+2026-03-26 02:47:50,960 [INFO] Loading: converted/housing_flat.csv
+2026-03-26 02:47:51,042 [INFO]   → 2008 rows × 70 columns
+2026-03-26 02:47:51,042 [INFO] Loading: converted/kaggle_combined.csv
+2026-03-26 02:47:51,046 [INFO]   → 2500 rows × 14 columns
+2026-03-26 02:47:51,046 [INFO] Loading: converted/magicbricks_flat.csv
+2026-03-26 02:47:51,184 [INFO]   → 3078 rows × 70 columns
+2026-03-26 02:47:51,184 [INFO] Loading: converted/squareyards_flat.csv
+2026-03-26 02:47:51,232 [INFO]   → 737 rows × 70 columns
+2026-03-26 02:47:51,232 [INFO] 
+Stacking all dataframes …
+2026-03-26 02:47:51,245 [INFO] 
+Master dataset (RAW, unclean):
+2026-03-26 02:47:51,245 [INFO]   Total rows    : 13,638
+2026-03-26 02:47:51,245 [INFO]   Total columns : 79
+2026-03-26 02:47:51,789 [INFO] 
+Saved → final/scraped_dataset.csv
+2026-03-26 02:48:40,649 [INFO] 
+Found 9 raw CSV files:
+2026-03-26 02:48:40,650 [INFO]   converted/._kaggle_combined.csv
+2026-03-26 02:48:40,650 [INFO]   converted/._synthetic_data.csv
+2026-03-26 02:48:40,650 [INFO]   converted/commonfloor_flat.csv
+2026-03-26 02:48:40,650 [INFO]   converted/dataset.csv
+2026-03-26 02:48:40,650 [INFO]   converted/housing_flat.csv
+2026-03-26 02:48:40,650 [INFO]   converted/kaggle_combined.csv
+2026-03-26 02:48:40,650 [INFO]   converted/magicbricks_flat.csv
+2026-03-26 02:48:40,650 [INFO]   converted/squareyards_flat.csv
+2026-03-26 02:48:40,650 [INFO]   converted/synthetic_data.csv
+2026-03-26 02:48:40,650 [INFO] Loading: converted/._kaggle_combined.csv
+2026-03-26 02:48:40,659 [ERROR]   FAILED to load converted/._kaggle_combined.csv: 'utf-8' codec can't decode byte 0xb0 in position 37: invalid start byte
+2026-03-26 02:48:40,660 [INFO] Loading: converted/._synthetic_data.csv
+2026-03-26 02:48:40,660 [ERROR]   FAILED to load converted/._synthetic_data.csv: 'utf-8' codec can't decode byte 0xb0 in position 37: invalid start byte
+2026-03-26 02:48:40,660 [INFO] Loading: converted/commonfloor_flat.csv
+2026-03-26 02:48:40,681 [INFO]   → 750 rows × 70 columns
+2026-03-26 02:48:40,682 [INFO] Loading: converted/dataset.csv
+2026-03-26 02:48:40,871 [INFO]   → 4565 rows × 70 columns
+2026-03-26 02:48:40,871 [INFO] Loading: converted/housing_flat.csv
+2026-03-26 02:48:40,940 [INFO]   → 2008 rows × 70 columns
+2026-03-26 02:48:40,940 [INFO] Loading: converted/kaggle_combined.csv
+2026-03-26 02:48:40,944 [INFO]   → 2500 rows × 14 columns
+2026-03-26 02:48:40,944 [INFO] Loading: converted/magicbricks_flat.csv
+2026-03-26 02:48:41,078 [INFO]   → 3078 rows × 70 columns
+2026-03-26 02:48:41,078 [INFO] Loading: converted/squareyards_flat.csv
+2026-03-26 02:48:41,115 [INFO]   → 737 rows × 70 columns
+2026-03-26 02:48:41,115 [INFO] Loading: converted/synthetic_data.csv
+2026-03-26 02:48:41,121 [INFO]   → 700 rows × 21 columns
+2026-03-26 02:48:41,121 [INFO] 
+Stacking all dataframes …
+2026-03-26 02:48:41,131 [INFO] 
+Master dataset (RAW, unclean):
+2026-03-26 02:48:41,131 [INFO]   Total rows    : 14,338
+2026-03-26 02:48:41,131 [INFO]   Total columns : 91
+2026-03-26 02:48:41,882 [INFO] 
+Saved → final/scraped_dataset.csv
