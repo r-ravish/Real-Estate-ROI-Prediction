@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Model Analysis & Graphs | Bangalore Real Estate ROI Predictor</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <style>
+    .graphs-header {
+      text-align: center;
+      margin-bottom: 3rem;
+      padding-top: 2rem;
+    }
+    .graphs-header h1 {
+      font-size: 3.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .graphs-header p {
+      color: var(--text-secondary);
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+    }
+    .graph-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 4rem;
+      margin-bottom: 4rem;
+    }
+    .graph-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 1.5rem;
+      padding: 2rem;
+      backdrop-filter: blur(10px);
+      transition: var(--transition);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+    .graph-card:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-5px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    }
+    .graph-card h3 {
+      font-size: 1.75rem;
+      margin-bottom: 0.5rem;
+      color: var(--text-primary);
+    }
+    .graph-card p.desc {
+      color: var(--text-secondary);
+      margin-bottom: 2rem;
+      font-size: 1rem;
+    }
+    .graph-img-container {
+      width: 100%;
+      border-radius: 1rem;
+      overflow: hidden;
+      background: #ffffff; /* White background for matplotlib plots */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 1rem;
+    }
+    .graph-img-container img {
+      width: 100%;
+      height: auto;
+      max-height: 500px;
+      object-fit: contain;
+      mix-blend-mode: multiply; /* Helps blend with white background */
+    }
+    
+    @media (min-width: 1024px) {
+      .grid-2-col {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <div class="logo">
+        <a href="/" style="display:flex; align-items:center; gap:0.5rem;">
+          <span class="logo-icon">●</span> BangaloreROI
+        </a>
+      </div>
+      <div class="nav-links">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/#predict-section">Predict</a>
+        <a class="nav-link active" href="/graphs">Graphs</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="page active" style="display:block;">
+    <div class="glow-bg"></div>
+    <div class="container">
+      
+      <div class="graphs-header reveal">
+        <h1>Model <span class="text-gradient">Analysis</span></h1>
+        <p>A deep dive into the performance, feature importance, and error distributions of our top machine learning models.</p>
+      </div>
+
+      <div class="graph-grid">
+        
+        <!-- Radar Chart -->
+        <div class="graph-card reveal">
+          <h3>Top 5 Models Comparison</h3>
+          <p class="desc">A multi-dimensional radar chart comparing R², MAE, and RMSE for the top 5 stacked models. Values are scaled so that larger areas represent better performance.</p>
+          <div class="grid-2-col">
+            <div class="graph-img-container" style="padding: 2rem;">
+              <img src="/static/plots/radar_comparison.png" alt="Radar Comparison">
+            </div>
+            <div style="display: flex; flex-direction: column; justify-content: center; padding: 2rem;">
+              <h4 style="margin-bottom: 1rem; font-size: 1.2rem; color: var(--accent-1);">Key Takeaways</h4>
+              <ul style="color: var(--text-secondary); line-height: 1.8; margin-left: 1rem;">
+                <li>The Stacked Ensemble consistently outperforms individual models across all three key metrics.</li>
+                <li>XGBoost and LightGBM show strong generalization, covering a large area on the radar.</li>
+                <li>Linear models (Ridge/Lasso) cover significantly less area, indicating they struggle with the complex, non-linear relationships in real estate data.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5-Fold CV -->
+        <div class="graph-card reveal">
+          <h3>Cross-Validation Stability</h3>
+          <p class="desc">5-Fold Cross-Validation R² scores with standard deviation error bars, showcasing the stability of our models across different data folds.</p>
+          <div class="graph-img-container">
+            <img src="/static/plots/cv_variance.png" alt="5-Fold CV Variance">
+          </div>
+        </div>
+
+        <!-- Feature Importance -->
+        <div class="graph-card reveal">
+          <h3>Feature Importance (Tree-Based Models)</h3>
+          <p class="desc">The most influential features driving the predictions for Random Forest and Gradient Boosting models.</p>
+          <div class="graph-img-container" style="max-height: none;">
+            <img src="/static/plots/feature_importances.png" alt="Feature Importances" style="max-height: 600px;">
+          </div>
+        </div>
+
+        <!-- Actual vs Predicted -->
+        <div class="graph-card reveal">
+          <h3>Actual vs. Predicted Scores</h3>
+          <p class="desc">Scatter plots displaying how closely the model's predictions align with actual property prices. Closer to the red dashed line means higher accuracy.</p>
+          <div class="graph-img-container">
+            <img src="/static/plots/actual_vs_predicted.png" alt="Actual vs Predicted">
+          </div>
+        </div>
+
+        <!-- Residuals -->
+        <div class="graph-card reveal">
+          <h3>Residual Analysis</h3>
+          <p class="desc">Analyzing prediction errors (residuals). A random distribution around the zero-line indicates the model is not systematically over or under-predicting.</p>
+          <div class="graph-img-container">
+            <img src="/static/plots/residual_analysis.png" alt="Residual Analysis">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <footer style="text-align: center; padding: 3rem 0; border-top: 1px solid var(--border); color: var(--text-muted); font-size: 0.9rem;">
+    Bangalore Real Estate ROI Predictor • Built with Python, XGBoost & Scikit-Learn
+  </footer>
+
+  <script>
+    // Reveal Animations
+    document.addEventListener('DOMContentLoaded', () => {
+      const reveals = document.querySelectorAll('.reveal');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+          }
+        });
+      }, { threshold: 0.1 });
+      
+      reveals.forEach(reveal => observer.observe(reveal));
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+{
+  "price_model": {
+    "test_R2": 0.723,
+    "test_MAE": 4363449.302,
+    "test_RMSE": 7423223.3783,
+    "test_MAPE": 26.97,
+    "cv_R2": 0.7067,
+    "cv_std": 0.0052,
+    "cv_folds": [
+      0.7087,
+      0.716,
+      0.7028,
+      0.7039,
+      0.7023
+    ],
+    "train_R2": 0.8003,
+    "n_features": 75,
+    "approach": "3-model regularized stacking",
+    "best_xgb_params": {
+      "subsample": 0.8,
+      "reg_lambda": 2.0,
+      "reg_alpha": 0.5,
+      "n_estimators": 400,
+      "min_child_weight": 5,
+      "max_depth": 6,
+      "learning_rate": 0.02,
+      "gamma": 0.3,
+      "colsample_bytree": 0.6
+    }
+  },
+  "rps_model": {
+    "test_R2": 0.9216,
+    "cv_R2": 0.9196
+  },
+  "rent_model": {
+    "R2": 0.9468,
+    "MAE": 7043.4054
+  },
+  "individual_results": {
+    "xgb": {
+      "model": "XGB (Tuned, Regularized)",
+      "MAE": 4400226.0155,
+      "RMSE": 7432989.5863,
+      "MAPE": 27.18,
+      "R2": 0.7222,
+      "AdjR2": 0.7106
+    },
+    "lgb": {
+      "model": "LGB (Regularized)",
+      "MAE": 4484028.1298,
+      "RMSE": 7538855.4851,
+      "MAPE": 27.62,
+      "R2": 0.7143,
+      "AdjR2": 0.7023
+    },
+    "et": {
+      "model": "ExtraTrees (Regularized)",
+      "MAE": 4413416.7175,
+      "RMSE": 7548094.4219,
+      "MAPE": 27.27,
+      "R2": 0.7136,
+      "AdjR2": 0.7016
+    }
+  },
+  "fi_rps": {
+    "price_per_sqft": 0.4115923047065735,
+    "pps_rank": 0.11836402118206024,
+    "pps_x_bhk": 0.11059191823005676,
+    "pps_x_tier": 0.07057494670152664,
+    "bhk": 0.0575411431491375,
+    "locality_tier_encoded": 0.02416507713496685,
+    "balconies": 0.02032647281885147,
+    "parking_count": 0.009445037692785263,
+    "furn_x_bhk": 0.007626411039382219,
+    "availability_encoded": 0.007397814653813839,
+    "total_sqft": 0.0073179323226213455,
+    "property_type_encoded": 0.007001414429396391,
+    "listing_type_encoded": 0.006799884606152773,
+    "bathrooms": 0.006778399925678968,
+    "bath_per_bhk": 0.0067372508347034454,
+    "property_age_yrs": 0.005991050507873297,
+    "latitude": 0.005920056253671646,
+    "sqft_rank": 0.005808072164654732,
+    "has_pool": 0.005798543803393841,
+    "has_lift": 0.0054396833293139935
+  },
+  "dataset": {
+    "rows": 12432,
+    "price_feats": 75,
+    "rent_feats": 54
+  }
+}

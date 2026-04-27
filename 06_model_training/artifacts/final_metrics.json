@@ -1,0 +1,150 @@
+{
+  "rps_model": {
+    "test_R2": 0.874,
+    "cv_R2": 0.9248,
+    "best_params": {
+      "subsample": 0.85,
+      "reg_lambda": 3.0,
+      "reg_alpha": 0.1,
+      "n_estimators": 1000,
+      "min_child_weight": 5,
+      "max_depth": 7,
+      "learning_rate": 0.01,
+      "gamma": 0,
+      "colsample_bytree": 0.8
+    }
+  },
+  "price_model": {
+    "test_R2": 0.677,
+    "cv_R2": 0.7505,
+    "best_params": {
+      "subsample": 0.85,
+      "reg_lambda": 0.5,
+      "reg_alpha": 0.05,
+      "n_estimators": 1000,
+      "min_child_weight": 1,
+      "max_depth": 6,
+      "learning_rate": 0.01,
+      "colsample_bytree": 0.85
+    }
+  },
+  "derived_roi": {
+    "test_R2": 0.0705,
+    "cv_R2": 0.079,
+    "test_MAE": 0.4961,
+    "test_RMSE": 0.5984
+  },
+  "stacked_roi": {
+    "test_R2": 0.1289,
+    "cv_R2": 0.1002
+  },
+  "price_results": {
+    "Ridge": {
+      "model": "Ridge \u2192 Price",
+      "MAE": 6539215.4582,
+      "RMSE": 14993238.2138,
+      "MAPE": 38.04,
+      "R2": 0.0165,
+      "AdjR2": -0.0062
+    },
+    "RF": {
+      "model": "RF \u2192 Price",
+      "MAE": 4814788.5951,
+      "RMSE": 8572191.5803,
+      "MAPE": 29.62,
+      "R2": 0.6785,
+      "AdjR2": 0.6711
+    },
+    "XGB": {
+      "model": "XGB \u2192 Price",
+      "MAE": 5005876.5238,
+      "RMSE": 8715265.3558,
+      "MAPE": 30.83,
+      "R2": 0.6677,
+      "AdjR2": 0.66
+    },
+    "LGB": {
+      "model": "LGB \u2192 Price",
+      "MAE": 4837469.4805,
+      "RMSE": 8518751.4796,
+      "MAPE": 29.78,
+      "R2": 0.6825,
+      "AdjR2": 0.6752
+    }
+  },
+  "rps_results": {
+    "XGB": {
+      "model": "XGB \u2192 rent_per_sqft",
+      "MAE": 4.5727,
+      "RMSE": 9.0613,
+      "MAPE": 13.66,
+      "R2": 0.8638,
+      "AdjR2": 0.8599
+    },
+    "LGB": {
+      "model": "LGB \u2192 rent_per_sqft",
+      "MAE": 4.2551,
+      "RMSE": 6.95,
+      "MAPE": 13.26,
+      "R2": 0.9199,
+      "AdjR2": 0.9176
+    },
+    "RF": {
+      "model": "RF \u2192 rent_per_sqft",
+      "MAE": 4.2667,
+      "RMSE": 6.8361,
+      "MAPE": 13.24,
+      "R2": 0.9225,
+      "AdjR2": 0.9202
+    }
+  },
+  "fi_rps": {
+    "price_per_sqft": 0.4067859351634979,
+    "pps_rank": 0.13115233182907104,
+    "pps_x_bhk": 0.09672331064939499,
+    "pps_x_tier": 0.06870082765817642,
+    "bhk": 0.053602542728185654,
+    "locality_tier_encoded": 0.0354485921561718,
+    "balconies": 0.02307181991636753,
+    "sqft_rank": 0.012477858923375607,
+    "amenity_x_bhk": 0.011094209738075733,
+    "furn_x_bhk": 0.009842917323112488,
+    "total_sqft": 0.008291145786643028,
+    "listing_type_encoded": 0.008215970359742641,
+    "parking_count": 0.007894526235759258,
+    "amenity_score": 0.006407140754163265,
+    "availability_encoded": 0.00610872358083725,
+    "carpet_sqft": 0.00571113545447588,
+    "sqft_x_tier": 0.004980265162885189,
+    "floor_fraction": 0.004598430823534727,
+    "sqft_per_bhk": 0.004555379506200552,
+    "dist_it_park_km": 0.004166614729911089
+  },
+  "fi_price": {
+    "parking_count": 0.2675389051437378,
+    "total_sqft": 0.20004649460315704,
+    "carpet_sqft": 0.09719986468553543,
+    "bhk": 0.0684949979186058,
+    "availability_encoded": 0.041127029806375504,
+    "rera_registered": 0.038125716149806976,
+    "bathrooms": 0.025897005572915077,
+    "balconies": 0.02576451562345028,
+    "property_type_encoded": 0.02100563794374466,
+    "listing_type_encoded": 0.016303155571222305,
+    "locality_tier_encoded": 0.01241621095687151,
+    "furnishing_encoded": 0.010226900689303875,
+    "amenity_score": 0.007726836949586868,
+    "dist_orr_km": 0.007156813982874155,
+    "dist_cbd_km": 0.007094922475516796,
+    "dist_metro_km": 0.006897414568811655,
+    "has_gym": 0.006836053915321827,
+    "latitude": 0.0067888726480305195,
+    "dist_it_park_km": 0.006753982976078987,
+    "dist_airport_km": 0.006606193725019693
+  },
+  "dataset": {
+    "rows": 12686,
+    "base_feats": 43,
+    "rent_feats": 54
+  }
+}

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bangalore Real Estate ROI Predictor</title>
+  <meta name="description" content="AI-powered Bangalore real estate price, rent, and ROI prediction using ML models trained on 14,320 property listings.">
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <div class="logo">
+        <span class="logo-icon">●</span> BangaloreROI
+      </div>
+      <div class="nav-links">
+        <a class="nav-link active" onclick="navigateTo('home')">Home</a>
+        <a class="nav-link" onclick="navigateTo('predict')">Predict</a>
+        <a class="nav-link" href="/graphs">Graphs</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HOME PAGE -->
+  <div id="page-home" class="page active">
+    <div class="glow-bg"></div>
+    
+    <section class="hero container">
+      <div class="hero-badge">Trained on 14,320 Properties</div>
+      <h1>Predict Real Estate<br><span class="text-gradient">ROI with AI</span></h1>
+      <p>A machine learning engine that forecasts property prices, achievable monthly rent, and gross rental yield across Bangalore with 92% rent accuracy.</p>
+      
+      <div class="hero-cta">
+        <button class="btn btn-primary" onclick="navigateTo('predict')">Start Predicting</button>
+        <button class="btn btn-secondary" onclick="document.getElementById('features').scrollIntoView({behavior: 'smooth'})">Learn More</button>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card" data-tilt>
+          <div class="stat-value counter" data-target="92">0</div>
+          <div class="stat-label">Rent R² Accuracy</div>
+        </div>
+        <div class="stat-card" data-tilt>
+          <div class="stat-value counter" data-target="70">0</div>
+          <div class="stat-label">Price R² Accuracy</div>
+        </div>
+        <div class="stat-card" data-tilt>
+          <div class="stat-value counter" data-target="64">0</div>
+          <div class="stat-label">Engineered Features</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section container">
+      <h2 class="section-title reveal">How the Model Works</h2>
+      <div class="features-grid">
+        <div class="feature-card reveal" data-tilt>
+          <div class="feature-icon">📊</div>
+          <h3>Data Driven</h3>
+          <p>We scraped, cleaned, and merged data from 5 major real estate platforms to create an unbiased, canonical dataset of Bangalore properties.</p>
+        </div>
+        <div class="feature-card reveal" data-tilt data-tilt-reverse="true">
+          <div class="feature-icon">🧠</div>
+          <h3>XGBoost Ensemble</h3>
+          <p>Using a stacked ensemble of gradient boosting models, we capture complex non-linear interactions like spatial proximity to IT parks and metro lines.</p>
+        </div>
+        <div class="feature-card reveal" data-tilt>
+          <div class="feature-icon">💡</div>
+          <h3>The Rent Breakthrough</h3>
+          <p>By predicting Rent-Per-Sqft using market positioning signals, we pushed our rental yield prediction accuracy from 71% to an industry-leading 92%.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- PREDICT PAGE -->
+  <div id="page-predict" class="page">
+    <div class="glow-bg"></div>
+    
+    <div class="container">
+      <div class="predict-header reveal">
+        <h1>Property <span class="text-gradient">Valuation</span></h1>
+        <p>Enter the property specifications below to receive an instant, AI-driven valuation for asking price, monthly rent, and ROI.</p>
+      </div>
+
+      <div class="predict-layout">
+        <!-- Left Side: Form -->
+        <div class="form-container reveal">
+          <form id="predict-form">
+            <div class="form-grid">
+              
+              <div class="form-group">
+                <label class="form-label">Location</label>
+                <select id="location" class="form-control"></select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Market Price / Sqft (₹)</label>
+                <input type="number" id="price_per_sqft" class="form-control" value="7500">
+                <span class="form-hint">Crucial for rent estimation. Look at local listings.</span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">BHK</label>
+                <select id="bhk" class="form-control">
+                  <option value="1">1</option><option value="2" selected>2</option>
+                  <option value="3">3</option><option value="4">4</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Total Sqft</label>
+                <input type="number" id="total_sqft" class="form-control" value="1200">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Bathrooms</label>
+                <select id="bathrooms" class="form-control">
+                  <option value="1">1</option><option value="2" selected>2</option><option value="3">3</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Balconies</label>
+                <select id="balconies" class="form-control">
+                  <option value="0">0</option><option value="1" selected>1</option><option value="2">2</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Floor Number</label>
+                <input type="number" id="floor_no" class="form-control" value="5">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Total Floors</label>
+                <input type="number" id="total_floors" class="form-control" value="14">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Property Age (Yrs)</label>
+                <input type="number" id="property_age_yrs" class="form-control" value="3" step="0.5">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Parking Count</label>
+                <select id="parking_count" class="form-control">
+                  <option value="0">0</option><option value="1" selected>1</option><option value="2">2</option>
+                </select>
+              </div>
+              
+              <div class="form-group">
+                <label class="form-label">Property Type</label>
+                <select id="property_type" class="form-control">
+                  <option value="0">Apartment</option><option value="1">Builder Floor</option>
+                  <option value="2">House</option><option value="4">Villa</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Furnishing</label>
+                <select id="furnishing" class="form-control">
+                  <option value="0">Furnished</option><option value="1" selected>Semi-Furnished</option>
+                  <option value="2">Unfurnished</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">RERA Registered</label>
+                <select id="rera_registered" class="form-control">
+                  <option value="1">Yes</option><option value="0">No</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Availability</label>
+                <select id="availability" class="form-control">
+                  <option value="0">Ready to Move</option><option value="1">Under Construction</option>
+                </select>
+              </div>
+
+              <!-- Amenities -->
+              <div class="form-group amenities-section">
+                <label class="form-label" style="margin-bottom: 1rem;">Amenities</label>
+                <div class="amenities-grid">
+                  <label class="checkbox-btn active"><input type="checkbox" name="lift" checked>Lift</label>
+                  <label class="checkbox-btn active"><input type="checkbox" name="security" checked>Security</label>
+                  <label class="checkbox-btn active"><input type="checkbox" name="power_backup" checked>Power Backup</label>
+                  <label class="checkbox-btn active"><input type="checkbox" name="water_supply" checked>Water Supply</label>
+                  <label class="checkbox-btn"><input type="checkbox" name="gym">Gym</label>
+                  <label class="checkbox-btn"><input type="checkbox" name="pool">Pool</label>
+                  <label class="checkbox-btn"><input type="checkbox" name="clubhouse">Clubhouse</label>
+                  <label class="checkbox-btn"><input type="checkbox" name="park">Park</label>
+                  <label class="checkbox-btn"><input type="checkbox" name="children_play">Play Area</label>
+                  <label class="checkbox-btn"><input type="checkbox" name="visitor_parking">Visitor Parking</label>
+                  <label class="checkbox-btn"><input type="checkbox" name="intercom">Intercom</label>
+                  <label class="checkbox-btn"><input type="checkbox" name="covered_parking">Covered Parking</label>
+                </div>
+              </div>
+
+              <!-- Submit -->
+              <div class="submit-section">
+                <button type="submit" class="btn btn-primary btn-submit" id="predict-btn">
+                  Run Valuation Engine
+                </button>
+              </div>
+
+            </div>
+          </form>
+        </div>
+
+        <!-- Right Side: Sticky Results -->
+        <div class="results-sidebar">
+          <div id="results-section" class="results-container sticky-results">
+            <div class="results-header">
+              <h2 style="font-family: var(--font-display); font-weight: 700;">Prediction Output</h2>
+            </div>
+            
+            <div class="results-grid-vertical">
+              <div class="result-card">
+                <div class="result-label">Estimated Price</div>
+                <div class="result-value" id="result-price">—</div>
+                <div class="result-sub">MAPE: ±28.5%</div>
+              </div>
+              
+              <div class="result-card primary">
+                <div class="result-label">Monthly Rent</div>
+                <div class="result-value" id="result-rent">—</div>
+                <div class="result-sub" id="result-rps">Rent/Sqft: —</div>
+              </div>
+              
+              <div class="result-card">
+                <div class="result-label">Gross Yield / ROI</div>
+                <div class="result-value" id="result-roi">—</div>
+                <div class="result-sub">Annual Return</div>
+              </div>
+            </div>
+
+            <div class="result-details-box" id="result-details">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+  <footer style="text-align: center; padding: 3rem 0; margin-top: 4rem; border-top: 1px solid var(--border); color: var(--text-muted); font-size: 0.9rem;">
+    Bangalore Real Estate ROI Predictor • Built with Python, XGBoost & Scikit-Learn
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

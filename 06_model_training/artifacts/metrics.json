@@ -1,0 +1,204 @@
+{
+  "approach": "Two-Stage (predict price + rent \u2192 compute ROI)",
+  "champion": "XGB Two-Stage (Tuned) \u2192 ROI",
+  "roi_test_R2": -0.0027,
+  "roi_test_RMSE": 0.6215,
+  "roi_test_MAE": 0.504,
+  "roi_cv_R2_mean": -0.0122,
+  "roi_cv_R2_std": 0.0098,
+  "price_model_R2": 0.677,
+  "rent_model_R2": 0.6499,
+  "price_cv_R2": 0.7505,
+  "rent_cv_R2": 0.7149,
+  "price_best_params": {
+    "subsample": 0.85,
+    "reg_lambda": 0.5,
+    "reg_alpha": 0.05,
+    "n_estimators": 1000,
+    "min_child_weight": 1,
+    "max_depth": 6,
+    "learning_rate": 0.01,
+    "colsample_bytree": 0.85
+  },
+  "rent_best_params": {
+    "subsample": 0.8,
+    "reg_lambda": 0.5,
+    "reg_alpha": 0,
+    "n_estimators": 700,
+    "min_child_weight": 3,
+    "max_depth": 6,
+    "learning_rate": 0.01,
+    "colsample_bytree": 0.7
+  },
+  "all_roi_results": {
+    "Ridge": {
+      "model": "Ridge Two-Stage \u2192 ROI",
+      "MAE": 0.5039,
+      "RMSE": 0.6211,
+      "MAPE": 13.45,
+      "R2": -0.0013,
+      "AdjR2": -0.0245
+    },
+    "RF": {
+      "model": "RF Two-Stage \u2192 ROI",
+      "MAE": 0.5093,
+      "RMSE": 0.6289,
+      "MAPE": 13.61,
+      "R2": -0.0265,
+      "AdjR2": -0.0503
+    },
+    "XGB": {
+      "model": "XGB Two-Stage \u2192 ROI",
+      "MAE": 0.564,
+      "RMSE": 0.705,
+      "MAPE": 15.03,
+      "R2": -0.2901,
+      "AdjR2": -0.32
+    },
+    "LGB": {
+      "model": "LGB Two-Stage \u2192 ROI",
+      "MAE": 0.5154,
+      "RMSE": 0.6328,
+      "MAPE": 13.74,
+      "R2": -0.0393,
+      "AdjR2": -0.0634
+    },
+    "Direct_XGB": {
+      "model": "XGBoost Direct \u2192 ROI",
+      "MAE": 0.5095,
+      "RMSE": 0.6255,
+      "MAPE": 13.76,
+      "R2": -0.0156,
+      "AdjR2": -0.0391
+    },
+    "Direct_LGB": {
+      "model": "LightGBM Direct \u2192 ROI",
+      "MAE": 0.4938,
+      "RMSE": 0.603,
+      "MAPE": 13.36,
+      "R2": 0.0561,
+      "AdjR2": 0.0342
+    }
+  },
+  "price_results": {
+    "Ridge": {
+      "model": "Ridge \u2192 Price",
+      "MAE": 6539215.4582,
+      "RMSE": 14993238.2138,
+      "MAPE": 38.04,
+      "R2": 0.0165,
+      "AdjR2": -0.0062
+    },
+    "RF": {
+      "model": "Random Forest \u2192 Price",
+      "MAE": 4814788.5951,
+      "RMSE": 8572191.5803,
+      "MAPE": 29.62,
+      "R2": 0.6785,
+      "AdjR2": 0.6711
+    },
+    "XGB": {
+      "model": "XGBoost \u2192 Price",
+      "MAE": 5044166.3311,
+      "RMSE": 8828443.5242,
+      "MAPE": 30.99,
+      "R2": 0.659,
+      "AdjR2": 0.6511
+    },
+    "LGB": {
+      "model": "LightGBM \u2192 Price",
+      "MAE": 4896973.3483,
+      "RMSE": 8606641.8786,
+      "MAPE": 30.05,
+      "R2": 0.6759,
+      "AdjR2": 0.6684
+    }
+  },
+  "rent_results": {
+    "Ridge": {
+      "model": "Ridge \u2192 Rent",
+      "MAE": 22096.7798,
+      "RMSE": 48080.6707,
+      "MAPE": 40.7,
+      "R2": 0.0161,
+      "AdjR2": -0.0067
+    },
+    "RF": {
+      "model": "Random Forest \u2192 Rent",
+      "MAE": 16897.974,
+      "RMSE": 28513.1853,
+      "MAPE": 32.83,
+      "R2": 0.654,
+      "AdjR2": 0.646
+    },
+    "XGB": {
+      "model": "XGBoost \u2192 Rent",
+      "MAE": 17652.7661,
+      "RMSE": 29643.0462,
+      "MAPE": 34.27,
+      "R2": 0.626,
+      "AdjR2": 0.6174
+    },
+    "LGB": {
+      "model": "LightGBM \u2192 Rent",
+      "MAE": 16846.0178,
+      "RMSE": 28537.8915,
+      "MAPE": 32.62,
+      "R2": 0.6534,
+      "AdjR2": 0.6454
+    }
+  },
+  "feature_importance_price": {
+    "parking_count": 0.2675389051437378,
+    "total_sqft": 0.20004649460315704,
+    "carpet_sqft": 0.09719986468553543,
+    "bhk": 0.0684949979186058,
+    "availability_encoded": 0.041127029806375504,
+    "rera_registered": 0.038125716149806976,
+    "bathrooms": 0.025897005572915077,
+    "balconies": 0.02576451562345028,
+    "property_type_encoded": 0.02100563794374466,
+    "listing_type_encoded": 0.016303155571222305,
+    "locality_tier_encoded": 0.01241621095687151,
+    "furnishing_encoded": 0.010226900689303875,
+    "amenity_score": 0.007726836949586868,
+    "dist_orr_km": 0.007156813982874155,
+    "dist_city_center_km": 0.007094922475516796,
+    "dist_metro_km": 0.006897414568811655,
+    "has_gym": 0.006836053915321827,
+    "latitude": 0.0067888726480305195,
+    "dist_nearest_it_park_km": 0.006753982976078987,
+    "dist_airport_km": 0.006606193725019693
+  },
+  "feature_importance_rent": {
+    "parking_count": 0.29665762186050415,
+    "total_sqft": 0.16376809775829315,
+    "carpet_sqft": 0.10248924791812897,
+    "bhk": 0.0881773829460144,
+    "availability_encoded": 0.033406615257263184,
+    "rera_registered": 0.03279406577348709,
+    "bathrooms": 0.02955378219485283,
+    "balconies": 0.02903762087225914,
+    "listing_type_encoded": 0.018153050914406776,
+    "property_type_encoded": 0.016242822632193565,
+    "flooring_type_encoded": 0.011896170675754547,
+    "locality_tier_encoded": 0.010382295586168766,
+    "furnishing_encoded": 0.010118863545358181,
+    "amenity_score": 0.00781263131648302,
+    "has_gas_pipeline": 0.007077232003211975,
+    "has_gym": 0.006139808800071478,
+    "dist_orr_km": 0.006111195310950279,
+    "latitude": 0.006056327372789383,
+    "dist_metro_km": 0.0060056899674236774,
+    "dist_city_center_km": 0.0059933848679065704
+  },
+  "dataset": {
+    "rows": 12686,
+    "features": 43
+  },
+  "overfit": {
+    "train_r2": 0.2558,
+    "test_r2": -0.0027,
+    "gap": 0.2585
+  }
+}

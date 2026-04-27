@@ -1,0 +1,106 @@
+{
+  "price_model_improved": {
+    "xgb_test_R2": 0.6925,
+    "xgb_test_MAE": 4737360.4103,
+    "xgb_test_RMSE": 8383919.4009,
+    "xgb_test_MAPE": 29.05,
+    "ensemble_test_R2": 0.6951,
+    "weighted_test_R2": 0.6968,
+    "cv_R2": 0.7165,
+    "cv_std": 0.0073,
+    "cv_folds": [
+      0.7207,
+      0.7048,
+      0.7195,
+      0.7257,
+      0.7119
+    ],
+    "train_R2": 0.8366,
+    "best_params": {
+      "subsample": 0.85,
+      "reg_lambda": 1.0,
+      "reg_alpha": 0.1,
+      "n_estimators": 2000,
+      "min_child_weight": 1,
+      "max_depth": 7,
+      "learning_rate": 0.005,
+      "gamma": 0.3,
+      "colsample_bytree": 0.7
+    },
+    "ensemble_weights": {
+      "xgb": 0.3,
+      "lgb": 0.1,
+      "rf": 0.6
+    },
+    "n_features": 64
+  },
+  "rps_model": {
+    "test_R2": 0.874,
+    "cv_R2": 0.9248,
+    "best_params": {
+      "subsample": 0.85,
+      "reg_lambda": 3.0,
+      "reg_alpha": 0.1,
+      "n_estimators": 1000,
+      "min_child_weight": 5,
+      "max_depth": 7,
+      "learning_rate": 0.01,
+      "gamma": 0,
+      "colsample_bytree": 0.8
+    }
+  },
+  "reconstructed_rent": {
+    "R2": 0.9482,
+    "MAE": 7203.2299,
+    "RMSE": 11030.2529
+  },
+  "fi_price": {
+    "parking_x_sqft": 0.28083303570747375,
+    "parking_count": 0.17877104878425598,
+    "sqft_squared": 0.10967758297920227,
+    "total_sqft": 0.06297426670789719,
+    "bhk": 0.03306243196129799,
+    "carpet_sqft": 0.030429352074861526,
+    "bhk_tier_med_price_log": 0.026319470256567,
+    "rera_registered": 0.017172077670693398,
+    "parking_x_bhk": 0.016648970544338226,
+    "bathrooms": 0.014593878760933876,
+    "total_rooms": 0.014215105213224888,
+    "availability_encoded": 0.01273750513792038,
+    "sqft_per_bhk": 0.01213392335921526,
+    "rooms_per_sqft": 0.011121329851448536,
+    "bath_per_bhk": 0.009504720568656921,
+    "balconies": 0.00932383444160223,
+    "sqft_rank": 0.008707549422979355,
+    "age_x_rera": 0.008508353494107723,
+    "bath_x_balc": 0.00836489349603653,
+    "property_type_encoded": 0.00711615476757288
+  },
+  "fi_rps": {
+    "price_per_sqft": 0.4067859351634979,
+    "pps_rank": 0.13115233182907104,
+    "pps_x_bhk": 0.09672331064939499,
+    "pps_x_tier": 0.06870082765817642,
+    "bhk": 0.053602542728185654,
+    "locality_tier_encoded": 0.0354485921561718,
+    "balconies": 0.02307181991636753,
+    "sqft_rank": 0.012477858923375607,
+    "amenity_x_bhk": 0.011094209738075733,
+    "furn_x_bhk": 0.009842917323112488,
+    "total_sqft": 0.008291145786643028,
+    "listing_type_encoded": 0.008215970359742641,
+    "parking_count": 0.007894526235759258,
+    "amenity_score": 0.006407140754163265,
+    "availability_encoded": 0.00610872358083725,
+    "carpet_sqft": 0.00571113545447588,
+    "sqft_x_tier": 0.004980265162885189,
+    "floor_fraction": 0.004598430823534727,
+    "sqft_per_bhk": 0.004555379506200552,
+    "dist_it_park_km": 0.004166614729911089
+  },
+  "dataset": {
+    "rows": 12686,
+    "price_feats": 64,
+    "rent_feats": 54
+  }
+}

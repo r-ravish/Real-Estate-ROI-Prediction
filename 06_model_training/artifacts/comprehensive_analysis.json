@@ -1,0 +1,70 @@
+{
+  "feature_selection": {
+    "variance_low": [
+      "latitude",
+      "longitude",
+      "listing_by_encoded"
+    ],
+    "pearson_top10": {
+      "total_sqft": 0.7474,
+      "carpet_sqft": 0.684,
+      "sqft_x_tier": 0.6253,
+      "sqft_x_floors": 0.6172,
+      "total_rooms": 0.5928,
+      "bhk": 0.5812,
+      "balconies": 0.5742,
+      "parking_count": 0.5378,
+      "furn_x_bhk": 0.5011,
+      "bathrooms": 0.4699
+    },
+    "rfe_selected": [
+      "bhk",
+      "bathrooms",
+      "balconies",
+      "total_floors",
+      "parking_count",
+      "rera_registered",
+      "has_security",
+      "amenity_score",
+      "property_type_encoded",
+      "furnishing_encoded",
+      "availability_encoded",
+      "locality_tier_encoded",
+      "sqft_per_bhk",
+      "bath_per_bhk",
+      "sqft_x_tier",
+      "amenity_x_bhk",
+      "total_rooms",
+      "amenity_density",
+      "rooms_per_sqft",
+      "sqft_rank"
+    ],
+    "xgb_top10": {
+      "total_sqft": 0.2608,
+      "carpet_sqft": 0.1264,
+      "bhk": 0.0837,
+      "rera_registered": 0.0534,
+      "total_rooms": 0.0459,
+      "availability_encoded": 0.0454,
+      "rooms_per_sqft": 0.0305,
+      "bathrooms": 0.0237,
+      "sqft_per_bhk": 0.0216,
+      "property_type_encoded": 0.0214
+    }
+  },
+  "pca": {
+    "n_components_95pct": 36,
+    "total_features": 56,
+    "eigenvalues_top5": [
+      8.7634,
+      3.8116,
+      3.5961,
+      2.4627,
+      2.3842
+    ],
+    "cumulative_var_5pc": 37.5,
+    "reconstruction_error": 0.038578,
+    "ridge_r2_no_pca": 0.287,
+    "ridge_r2_with_pca": 0.2496
+  }
+}
